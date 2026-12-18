@@ -14,19 +14,24 @@ layout: post
 related_cve: CVE-2026-154795
 ---
 
-Summary
+### Summary
+
 Open WebUI v0.12.5 contains an authorization flaw in the knowledge-base pending-file Server-Sent Events (SSE) endpoint, /api/v1/knowledge/{id}/files/pending?stream=true.
 
 The endpoint validates knowledge-base read permissions when the SSE connection is established but does not revalidate them during subsequent polling. Consequently, an authenticated user who previously had read access can continue receiving newly uploaded pending-file records after an administrator revokes their permissions.
 
-Details
-Affected component
+### Details
+
+#### Affected component
+
 Product: Open WebUI
 Confirmed affected version: v0.12.5
 Endpoint: GET /api/v1/knowledge/{id}/files/pending?stream=true
 Source: backend/open_webui/routers/knowledge.py
 Functions: get_pending_knowledge_files() and its nested event_stream()
-Root cause
+
+#### Root cause
+
 The endpoint checks whether the authenticated user is an administrator, the knowledge-base owner, or a user with an active read grant before establishing the SSE response.
 
 However, this authorization check is performed only once, before the long-lived stream begins.
@@ -46,7 +51,8 @@ The stream polls approximately every three seconds, for up to 1,200 iterations.
 
 The file retrieval method does not independently validate the requesting user's authorization. It selects pending or processing files associated with the specified knowledge base and returns their serialized file models.
 
-Security boundary violation
+#### Security boundary violation
+
 A knowledge-base owner can revoke a collaborator's read permission. After revocation, that collaborator should no longer receive knowledge-base file information.
 
 Instead, an SSE connection established before revocation retains the ability to retrieve pending-file records.
@@ -60,18 +66,21 @@ The existing SSE connection remains active.
 New files uploaded after revocation appear in the old connection's responses.
 This is an authorization enforcement failure across a long-lived connection.
 
-Duration and exploitation conditions
+#### Duration and exploitation conditions
+
 The stream has a maximum polling duration of one hour from connection establishment. It can terminate earlier when no pending files remain.
 
 Disclosure of a particular newly uploaded file is timing-dependent because the file must still match the pending-file query during a polling iteration.
 
-Proof of concept
+### Proof of concept
 
 Accounts: One administrator and one regular user (JAM)
+
 Test setup: Isolated knowledge base created specifically for the PoC
 
 Authorization requirement: The regular user initially has valid read permission on the knowledge base
-Reproduction Steps
+
+#### Reproduction Steps
 
 1. Prepare two authenticated sessions
 
@@ -502,7 +511,8 @@ def main() -> int:
 if __name__ == '__main__':
     sys.exit(main())
 ```
-Replace the base URL, cookie paths, and target user UUID with values from the test environment.
+
+#### Replace the base URL, cookie paths, and target user UUID with values from the test environment.
 
 3. Initial authorization and stream establishment
 
@@ -542,7 +552,8 @@ It parses the SSE JSON payloads and matches complete file UUIDs against the 10 p
 
 Despite the user's fresh request being denied, the original SSE connection continues returning records for the newly uploaded files.
 
-Actual Test Results
+#### Actual Test Results
+
 Execution timestamp: October 30, 2026 (UTC)
 
 [21:55:20.696] Created isolated test KB:
@@ -582,7 +593,9 @@ Old SSE stream disclosed new file records
 after fresh access was denied.
 
 [INFO] Saved minimal JSON evidence: evidence.json
-Verification Summary
+
+#### Verification Summary
+
 Verification	Observed Result
 Initial read authorization	HTTP 200
 Original SSE connection	HTTP 200, text/event-stream
@@ -607,13 +620,16 @@ The endpoint performs authorization only before establishing the SSE response. T
 
 The stream can run for up to one hour from connection establishment, subject to early termination when no pending files remain.
 
-Conclusion
+#### Conclusion
+
 The PoC demonstrates a reproducible post-revocation authorization failure in Open WebUI v0.12.5.
 
 The revoked user's new HTTP requests are denied, while their previously established SSE connection continues disclosing newly uploaded pending-file records.
 
-evidance.json
+#### evidance.json
+
 $ cat evidence.json   
+```json
 {
   "target": "http://chat.openwebui.local",
   "started_utc": "2026-10-30T21:55:20.401+00:00",
@@ -1284,3 +1300,4 @@ $ cat evidence.json
   ],
   "finished_utc": "2026-10-30T21:56:23.789+00:00"
 }
+```
