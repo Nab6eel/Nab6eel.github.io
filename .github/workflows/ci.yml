@@ -1,0 +1,33 @@
+name: "CI"
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: 3.4
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: "production"
+
+      - name: Fail on confidential markers
+        run: |
+          if grep -rIl -E 'PRIVATE-CANARY|<!-- section:' _site; then
+            echo "::error::Confidential marker found in build output"
+            exit 1
+          fi
+          echo "No confidential markers found."

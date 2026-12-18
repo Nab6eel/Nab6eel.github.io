@@ -1,0 +1,11 @@
+{% assign category_posts = site.categories[include.category] %}
+
+{% if category_posts.size > 0 %}
+  <div class="research-grid">
+    {% for post in category_posts %}
+      {% include article-card.html post=post lang=include.lang %}
+    {% endfor %}
+  </div>
+{% else %}
+  <p class="research-empty">No published articles in this section yet.</p>
+{% endif %}

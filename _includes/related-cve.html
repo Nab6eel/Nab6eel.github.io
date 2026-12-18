@@ -1,0 +1,18 @@
+{% if page.related_cve %}
+  {% assign linked_cve = site.posts | where_exp: 'item', 'item.cve.id == page.related_cve' | first %}
+  {% if linked_cve %}
+    <aside class="related-cve">
+      <span class="related-cve__label">Related CVE</span>
+      <a href="{{ linked_cve.url | relative_url }}">{{ page.related_cve }} — {{ linked_cve.title }}</a>
+    </aside>
+  {% endif %}
+{% endif %}
+{% if page.cve.id %}
+  {% assign linked_pocs = site.posts | where: 'related_cve', page.cve.id %}
+  {% for linked_poc in linked_pocs %}
+    <aside class="related-cve">
+      <span class="related-cve__label">Proof of concept</span>
+      <a href="{{ linked_poc.url | relative_url }}">{{ linked_poc.title }}</a>
+    </aside>
+  {% endfor %}
+{% endif %}

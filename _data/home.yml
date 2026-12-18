@@ -1,0 +1,25 @@
+eyebrow: Security researcher · analyst · engineer
+heading: Think. Build. Crack.
+lead: >-
+  I am a security researcher and analyst, curious about how things work. I
+  build them, break them apart, and repeat. This site contains my findings and
+  research analysis.
+
+focus:
+  - title: Vulnerability research
+    icon: fas fa-magnifying-glass
+    text: Source-code review and runtime testing across web applications, APIs and build pipelines.
+  - title: Security engineering
+    icon: fas fa-shield-halved
+    text: Authentication, authorization and trust boundaries designed for failure, not for demos.
+  - title: Disclosure practice
+    icon: fas fa-file-shield
+    text: Coordinated timelines, vendor advisories and CVE records kept accurate and complete.
+  - title: Development
+    icon: fas fa-code
+    text: Static publishing, CLI tooling and small systems that stay auditable over time.
+
+connect:
+  text: >-
+    For coordinated disclosure, corrections or collaboration, use GitHub or
+    email. Security reports are acknowledged as soon as they are read.

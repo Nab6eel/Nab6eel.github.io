@@ -1,0 +1,27 @@
+{% assign post = include.post %}
+{% assign lang = include.lang | default: site.lang %}
+<div class="research-card">
+  <span class="research-card__icon">
+    {% include category-icon.html category=post.categories.first post=post %}
+  </span>
+  <div class="research-card__body">
+    <div class="research-card__meta">
+      {% if post.cve.severity %}
+        <span class="severity severity--{{ post.cve.severity | downcase }}">{{ post.cve.severity }}</span>
+      {% else %}
+        <span class="research-card__category">{{ post.categories | first }}</span>
+      {% endif %}
+      {% include datetime.html date=post.date lang=lang %}
+    </div>
+    <h3 class="research-card__title"><a class="stretched-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    {% if post.description %}
+      <p class="research-card__desc">{{ post.description }}</p>
+    {% endif %}
+    {% if post.cve.id %}
+      <span class="research-card__id">{{ post.cve.id }}</span>
+    {% endif %}
+    {% if post.related_cve %}
+      <span class="research-card__id">Related: {{ post.related_cve }}</span>
+    {% endif %}
+  </div>
+</div>

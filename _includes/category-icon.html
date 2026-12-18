@@ -1,0 +1,26 @@
+{% assign _post = include.post %}
+{% if _post.image %}
+  {% assign _src = _post.image.path | default: _post.image %}
+  {% unless _src contains '://' %}
+    {% assign _base = site.baseurl | remove: '/' %}
+    {% assign _src = _src | remove: _base | replace: '///', '/' | replace: '//', '/' %}
+    {% assign _first = _src | slice: 0 %}
+    {% unless _first == '/' %}{% assign _src = '/' | append: _src %}{% endunless %}
+  {% endunless %}
+  <img class="card-thumb" src="{{ _src }}" alt="" loading="lazy">
+{% elsif _post.icon %}
+  <i class="{{ _post.icon }}" aria-hidden="true"></i>
+{% else %}
+  {% case include.category %}
+    {% when 'Security' %}{% assign icon = 'fa-shield-halved' %}
+    {% when 'Development' %}{% assign icon = 'fa-code' %}
+    {% when 'POC' %}
+    {% assign icon = 'fa-terminal' %}
+  {% when 'CVE' %}{% assign icon = 'fa-bug' %}
+    {% when 'Research' %}{% assign icon = 'fa-flask' %}
+    {% when 'Walkthroughs' %}{% assign icon = 'fa-flag' %}
+    {% when 'Tools' %}{% assign icon = 'fa-screwdriver-wrench' %}
+    {% else %}{% assign icon = 'fa-file-lines' %}
+  {% endcase %}
+  <i class="fas {{ icon }}" aria-hidden="true"></i>
+{% endif %}
