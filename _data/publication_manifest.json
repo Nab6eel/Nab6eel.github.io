@@ -15,7 +15,7 @@
     "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "147783474ba1e2e866ab8cd8a995502d73bba18b1f4e010272870776a547c358",
+      "sha256": "6e33c405491ca8296d332d269bcd4a93210c71cf87951873c9a1e12fb21a67c3",
       "slug": "cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
     },
     "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
@@ -41,6 +41,12 @@
       "date": "2026-12-18",
       "sha256": "43d9f5bc0551f7859dd8ca14e7d10045608408936a10098ef3883abf1738710b",
       "slug": "htb-pentest-notes"
+    },
+    "_posts/2026-12-18-poc-w4-message-edit-bypass.md": {
+      "category": "POC",
+      "date": "2026-12-18",
+      "sha256": "04ecca2f4c75263b95bee100c478a7e316bdc4a6d1b4a5e73c48e66e0263e05b",
+      "slug": "poc-w4-message-edit-bypass"
     }
   },
   "attachments": {
@@ -106,6 +112,15 @@
     },
     "assets/img/posts/htb-pentest-notes/pentest-notes-07.png": {
       "sha256": "ac2974d5968f597247264a8cfcd3a69db769095da4190a23195a350dea31cc84"
+    },
+    "assets/img/posts/poc-w4-message-edit-bypass/w4-01.png": {
+      "sha256": "7e548a4e17726e8e7db29f9a0944a0ce53658b8ff4e499d589027fe111e221b6"
+    },
+    "assets/img/posts/poc-w4-message-edit-bypass/w4-02.png": {
+      "sha256": "3160d5f59769abf631aa48cb5d4a2c9612b0887518196358bfdf58fb6a68566e"
+    },
+    "assets/img/posts/poc-w4-message-edit-bypass/w4-03.png": {
+      "sha256": "a47b7779b38f8dc36ff4c4cecd3a4782de359e445d6a632e95f833ff530180cd"
     }
   },
   "version": 1
