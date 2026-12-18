@@ -35,6 +35,12 @@
       "date": "2026-12-18",
       "sha256": "062dec61dcc202e89fadbed5153b90d54af080a2ff9839096a639b5681a633bb",
       "slug": "dpy-aescrypt"
+    },
+    "_posts/2026-12-18-htb-pentest-notes.md": {
+      "category": "Walkthroughs",
+      "date": "2026-12-18",
+      "sha256": "43d9f5bc0551f7859dd8ca14e7d10045608408936a10098ef3883abf1738710b",
+      "slug": "htb-pentest-notes"
     }
   },
   "attachments": {
@@ -76,6 +82,30 @@
     },
     "assets/img/posts/htb-cctv/cover.png": {
       "sha256": "104501d665db5511641271361b6106281f6b21c114aa351c26890e50d1e0d39a"
+    },
+    "assets/img/posts/htb-pentest-notes/cover.png": {
+      "sha256": "4d0f4a460d8dd97e400a44c7d263b04f329d9fb6423ca21da688190979a231a2"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-01.png": {
+      "sha256": "4d0f4a460d8dd97e400a44c7d263b04f329d9fb6423ca21da688190979a231a2"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-02.png": {
+      "sha256": "707e2982ae0de17ff762a67fd51e7e25c415461c9ac827078cb9ca11e423b356"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-03.png": {
+      "sha256": "b2838705ca9294ebf484cfa8676362f819d0dbf4c3d54de9c910c281d90d725d"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-04.png": {
+      "sha256": "d1a0c1efe104676424662ad3e705e05a6fb78a38945a309402a50447eda51b36"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-05.png": {
+      "sha256": "89752fa848709c5a78f11aba6ebe42debcd97275da1aa099f1b9c24bfdd0fcee"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-06.png": {
+      "sha256": "5c6c09befe65b4225ccdfbc50fd585e01d85fcc7ae6324415d288e9a8e5b5bbf"
+    },
+    "assets/img/posts/htb-pentest-notes/pentest-notes-07.png": {
+      "sha256": "ac2974d5968f597247264a8cfcd3a69db769095da4190a23195a350dea31cc84"
     }
   },
   "version": 1
