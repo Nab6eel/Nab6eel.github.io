@@ -9,25 +9,25 @@
     "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "8f68d6f510f2148c62515541cced26bffe6129d1bc2f73fa15110aa141da0b96",
+      "sha256": "b99f4958e9fe50c1e139c2734148236f5b4d0ad27601dceca5d52157f888a5b3",
       "slug": "cve-2026-154672-open-webui-terminal-proxy-policy-path"
     },
     "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "7cbad7d454b10f1a5aec5d72a0b5d67129e8d649d60ee427c79a40e33dfa36a3",
+      "sha256": "07c1be42b3796133d924c6071710519dd766c2f780eadad339fe6a1496b83cbe",
       "slug": "cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
     },
     "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "fc3855d0b871b502393eb16dc9943cca51ebc2c3f8521c034bc6f7f31db8fb20",
+      "sha256": "7a814b3188d88d81e45986469be9c926bf2b14d7e9db1b5b5cb3859e1ac9eb60",
       "slug": "cve-2026-154792-open-webui-channels-notes-token-connection"
     },
     "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "5c38e03565901d2c59bb5a0ade90e35abd09ed942c5fb4c87aef0e93b76f161c",
+      "sha256": "2555c08bd523efa0d5db94dea3e4eac6d666a5688373d8c4ddd0708f8bb6221f",
       "slug": "cve-2026-154795-open-webui-pending-files-feed"
     },
     "_posts/2026-12-18-dpy-aescrypt.md": {
