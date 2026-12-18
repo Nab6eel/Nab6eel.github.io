@@ -1,8 +1,8 @@
 ---
 title: 'dpyAesCrypt.py: pyAesCrypt Brute-Force Tool'
 description: Multithreaded Python tool that runs a wordlist against .aes files encrypted with pyAesCrypt, with password length filtering, progress and ETA reporting, and optional automatic decryption.
-date: 2026-12-18
-last_modified_at: 2026-12-18
+date: 2025-08-01
+last_modified_at: 2026-10-24
 categories:
 - Tools
 tags:
@@ -16,6 +16,9 @@ tags:
 author: Nab6eel
 layout: post
 icon: fas fa-key
+github_stats:
+  stars: 18
+  forks: 4
 ---
 
 ## Overview

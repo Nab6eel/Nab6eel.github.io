@@ -1,5 +1,11 @@
 {
   "articles": {
+    "_posts/2025-08-01-dpy-aescrypt.md": {
+      "category": "Tools",
+      "date": "2025-08-01",
+      "sha256": "2f28ca3d2e79e17a8026f1d6c986d93ea800c3eb34641b5c1519b54f9dc52340",
+      "slug": "dpy-aescrypt"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "Walkthroughs",
       "date": "2026-03-08",

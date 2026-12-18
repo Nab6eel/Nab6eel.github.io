@@ -17,6 +17,9 @@
     {% if post.description %}
       <p class="research-card__desc">{{ post.description }}</p>
     {% endif %}
+    {% if post.github_stats %}
+      <p class="research-card__desc">{{ post.github_stats.stars }} stars, {{ post.github_stats.forks }} forks</p>
+    {% endif %}
     {% if post.cve.id %}
       <span class="research-card__id">{{ post.cve.id }}</span>
     {% endif %}
