@@ -13,12 +13,11 @@ database or paid service.
 | Section | URL | Purpose |
 | --- | --- | --- |
 | Security | `/security/` | Public vulnerability analysis and security engineering |
-| Development | `/development/` | Software engineering and development practice |
+| Development | `/development/` | Software engineering, development practice and tool documentation |
 | POCs | `/pocs/` | Proofs of concept linked to CVEs and security articles |
 | Published CVEs | `/cves/` | Officially assigned, disclosed vulnerabilities |
 | Research | `/research/` | Investigations, experiments and lessons learned |
 | Walkthroughs | `/walkthroughs/` | CTF and machine walkthroughs |
-| Tools & Resources | `/tools/` | Personal and third-party tool documentation |
 
 No posts are published yet. Approved articles are exported into `_posts/` from
 the private repository by the publishing pipeline; manually added posts are

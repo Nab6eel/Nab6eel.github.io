@@ -5,6 +5,12 @@
       "date": "2026-03-08",
       "sha256": "d0406591450c08130c17f0d7c91842f0f5332fe88c40e000d6a79df736bbf556",
       "slug": "htb-cctv"
+    },
+    "_posts/2026-12-18-dpy-aescrypt.md": {
+      "category": "Tools",
+      "date": "2026-12-18",
+      "sha256": "062dec61dcc202e89fadbed5153b90d54af080a2ff9839096a639b5681a633bb",
+      "slug": "dpy-aescrypt"
     }
   },
   "attachments": {

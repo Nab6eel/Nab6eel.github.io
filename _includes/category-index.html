@@ -1,4 +1,13 @@
-{% assign category_posts = site.categories[include.category] %}
+{% assign category_names = include.categories | default: include.category | split: "," %}
+{% assign category_posts = "" | split: "" %}
+{% for name in category_names %}
+  {% assign category_name = name | strip %}
+  {% assign posts = site.categories[category_name] %}
+  {% if posts.size > 0 %}
+    {% assign category_posts = category_posts | concat: posts %}
+  {% endif %}
+{% endfor %}
+{% assign category_posts = category_posts | sort: "date" | reverse %}
 
 {% if category_posts.size > 0 %}
   <div class="research-grid">

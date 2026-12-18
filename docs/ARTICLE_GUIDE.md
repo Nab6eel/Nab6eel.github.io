@@ -14,7 +14,7 @@ does not grant publication permission.
 | `CVE` | `articles/cves/` | Vulnerabilities you discovered and that have an assigned CVE |
 | `Research` | `articles/research/` | Investigations, experiments, hypotheses and lessons |
 | `Walkthroughs` | `articles/walkthroughs/` | CTF and machine walkthroughs |
-| `Tools` | `articles/tools/` | Personal projects and third-party tool documentation |
+| `Tools` | `articles/tools/` | Personal projects and third-party tool documentation (listed under `/development/`) |
 
 The category in front matter must match the directory. A `Security` article in
 `articles/cves/` is rejected.
