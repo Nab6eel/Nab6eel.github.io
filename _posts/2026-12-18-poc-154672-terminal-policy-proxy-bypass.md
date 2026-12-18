@@ -1,6 +1,6 @@
 ---
 title: 'CVE-2026-154672 PoC: Terminal users can run commands in Terminals policies they were not granted via the proxy path'
-description: Step-by-step PoC for CVE-2026-154795 where a revoked user's open knowledge-base pending-files SSE connection keeps receiving records for files uploaded after revocation.
+description: Step-by-step PoC for CVE-2026-154672 where a terminal user runs commands in a Terminals policy they were not granted via the proxy path.
 date: 2026-12-18
 last_modified_at: 2026-12-18
 categories:
