@@ -781,6 +781,32 @@
   margin: auto;
 }
 
+#post-list .post-preview .card-body {
+  padding: 1rem 1.1rem;
+}
+
+#post-list .post-preview .card-body .card-title {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+#post-list .post-preview .card-body .card-text {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+#post-list .post-preview .card-body .card-text.content p {
+  line-height: 1.6;
+}
+
+#post-list .post-preview .card-body .post-meta {
+  font-size: 0.72rem;
+}
+
+#post-list .card-wrapper:not(:last-child) {
+  margin-bottom: 1rem;
+}
+
 .research-card__icon,
 .feed-card__icon,
 .featured-card__icon {
