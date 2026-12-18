@@ -1,5 +1,40 @@
 {
-  "articles": {},
-  "attachments": {},
+  "articles": {
+    "_posts/2026-03-08-htb-cctv.md": {
+      "category": "Walkthroughs",
+      "date": "2026-03-08",
+      "sha256": "d0406591450c08130c17f0d7c91842f0f5332fe88c40e000d6a79df736bbf556",
+      "slug": "htb-cctv"
+    }
+  },
+  "attachments": {
+    "assets/img/posts/htb-cctv/cctv-01.png": {
+      "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
+    },
+    "assets/img/posts/htb-cctv/cctv-02.png": {
+      "sha256": "474c5c2e202e02277920ef09c7a7cc4474b102810a78ca03126b3dcd33c3587e"
+    },
+    "assets/img/posts/htb-cctv/cctv-03.png": {
+      "sha256": "fdb14ea815ef62aad3033e9b49fa679d2cf6e011fa3124491e2a52a948d984ff"
+    },
+    "assets/img/posts/htb-cctv/cctv-04.png": {
+      "sha256": "c7a534eb1a166b5cbf5f1e513448877c70e701b23c422739e0c7acdb82a63dfd"
+    },
+    "assets/img/posts/htb-cctv/cctv-05.png": {
+      "sha256": "89c219dc1d2f81afb35c2a0a0fcfe3ae56caa3b17fc5a01f707867aa1431bc4c"
+    },
+    "assets/img/posts/htb-cctv/cctv-06.png": {
+      "sha256": "3591c12e8105d393919e0b877ed8af18590b8450725859fceda150b23532747e"
+    },
+    "assets/img/posts/htb-cctv/cctv-07.png": {
+      "sha256": "69c18665eb70438ffbeaff254ce15a35352f3147ed2f3b91ac61f44e20d9dc0c"
+    },
+    "assets/img/posts/htb-cctv/cctv-08.png": {
+      "sha256": "aac1e6ff94670e95828c7a99c6c1b4f82902f2bc5fec460242af9c902124a936"
+    },
+    "assets/img/posts/htb-cctv/cover.png": {
+      "sha256": "104501d665db5511641271361b6106281f6b21c114aa351c26890e50d1e0d39a"
+    }
+  },
   "version": 1
 }
