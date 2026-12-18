@@ -11,6 +11,7 @@ tags:
 - Open WebUI
 author: Nab6eel
 layout: post
+icon: /assets/img/posts/poc-w4-message-edit-bypass/openwebui-logo.png
 related_cve: CVE-2026-154692
 ---
 

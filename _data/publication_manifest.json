@@ -45,19 +45,19 @@
     "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md": {
       "category": "POC",
       "date": "2026-12-18",
-      "sha256": "71f33deb20273b4140273c4f555e4125c1f83a53946d1003dac9fe2329447050",
+      "sha256": "7cd182a08926b0ac1b51d7a9bcc913205cfa0e8a9a18baf0ea7e1231504fccb1",
       "slug": "poc-154672-terminal-policy-proxy-bypass"
     },
     "_posts/2026-12-18-poc-154795-pending-files-stream.md": {
       "category": "POC",
       "date": "2026-12-18",
-      "sha256": "abc3e1ad1fd9f8c75a9f1821134f5421a677d7b325dd8b8aa0523c721c75ea1c",
+      "sha256": "7bc1d7620b70c00c280133f0c733d4331763ba1bff760f400b058a1249dfce7f",
       "slug": "poc-154795-pending-files-stream"
     },
     "_posts/2026-12-18-poc-w4-message-edit-bypass.md": {
       "category": "POC",
       "date": "2026-12-18",
-      "sha256": "04ecca2f4c75263b95bee100c478a7e316bdc4a6d1b4a5e73c48e66e0263e05b",
+      "sha256": "ca0eae1798130c9c05f4f8d09f7e9615eea2cf5a604bc9f6a4261f4a2c3d3eda",
       "slug": "poc-w4-message-edit-bypass"
     }
   },
@@ -124,6 +124,15 @@
     },
     "assets/img/posts/htb-pentest-notes/pentest-notes-07.png": {
       "sha256": "ac2974d5968f597247264a8cfcd3a69db769095da4190a23195a350dea31cc84"
+    },
+    "assets/img/posts/poc-154672-terminal-policy-proxy-bypass/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/poc-154795-pending-files-stream/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/poc-w4-message-edit-bypass/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
     },
     "assets/img/posts/poc-w4-message-edit-bypass/w4-01.png": {
       "sha256": "7e548a4e17726e8e7db29f9a0944a0ce53658b8ff4e499d589027fe111e221b6"

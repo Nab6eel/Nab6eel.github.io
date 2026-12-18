@@ -11,6 +11,7 @@ tags:
 - Open WebUI
 author: Nab6eel
 layout: post
+icon: /assets/img/posts/poc-154672-terminal-policy-proxy-bypass/openwebui-logo.png
 related_cve: CVE-2026-154672
 ---
 
