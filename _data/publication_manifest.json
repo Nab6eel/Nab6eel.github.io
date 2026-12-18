@@ -15,7 +15,7 @@
     "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "6e33c405491ca8296d332d269bcd4a93210c71cf87951873c9a1e12fb21a67c3",
+      "sha256": "7cbad7d454b10f1a5aec5d72a0b5d67129e8d649d60ee427c79a40e33dfa36a3",
       "slug": "cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
     },
     "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
