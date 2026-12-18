@@ -162,9 +162,9 @@ The web service runs on port 8080 (Jetty) with a **Principal Internal Platform**
 
 ![Principal login page](/assets/img/posts/htb-principal/principal-01.png)
 
-![Network tab showing the /api/auth/jwks request](/assets/img/posts/htb-principal/principal-02.png)
+![Network tab showing the JWKS request](/assets/img/posts/htb-principal/principal-02.png)
 
-![API/auth/jwks response exposing the RSA public key](/assets/img/posts/htb-principal/principal-03.png)
+![JWKS response exposing the RSA public key](/assets/img/posts/htb-principal/principal-03.png)
 
 ![app.js JWT claims schema and API endpoints](/assets/img/posts/htb-principal/principal-04.png)
 
@@ -228,7 +228,7 @@ $ python3 jwt.py --target http://10.129.3.233:8080 --dump-token
 eyJhbGciOiJSU0EtT0FFUC0yNTYiLCJlbmMiOiJBMTI4R0NNIn0.kYpx4_01dptYEpztFKziXQgYUQJSpoqGs14US1_ePEx2hQ8ODLYFsARqtAT3i2C1XUUSFrjG_huScFICUd6unYtYs7SGitNc9sjFaQEQGmYYjHos3Vf72ScsIIvluTrMzviL5frUpUKsEmfdZ9-PqJbtyBKWgkvi6S9GYQlWR5Gis1KrIKn0agYr_vLSKg26VoUBarmOjLow60NaX_ZCb-GfD3cRog9BO9jn_ZFC3pNa4nzDEM91Ywx_GepEF4XTSe44XmUsrGkqo4k5uIhwTLCqhnTRlp_kxD-OLc0knoxDkLJW7L6EjeK8J41JD82N95C7yyPrZoVvWF6YdOQJ8w.f4aTGxcjjc-c4p0H.cYlc4gMjGB2A9vBiKa9qfyT80mPd8d6cJLk-M0zJK_azMOZweK-x2FnfLSsk02DQp8JREfab000BpIZWcwNoO_oaaWFBeXouRDrULrgi-b1IjYmFJxko5a-y90qxzjuTs1W2SOzS0xqylscCjJ-b5s6UnuKU3gthNgBhGgUdC7mrH8QSubpJVMdvxnlvFD6j3nbK4HE.qsA9tn6Ye1ep5Y_K0adIHw
 ```
 
-![jwt.py forging a JWE token and /api/dashboard response](/assets/img/posts/htb-principal/principal-05.png)
+![jwt.py forging a JWE token and dashboard response](/assets/img/posts/htb-principal/principal-05.png)
 
 With the forged token, we can access admin endpoints:
 - `/api/dashboard` - Dashboard access
