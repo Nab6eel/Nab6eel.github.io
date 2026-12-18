@@ -828,6 +828,14 @@
   overflow: hidden;
 }
 
+.research-card__icon .card-thumb,
+.feed-card__icon .card-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .pub-item__icon img,
 .updates-list__icon img {
   width: 1.15rem;

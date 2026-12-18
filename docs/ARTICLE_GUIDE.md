@@ -124,6 +124,9 @@ Reference the exported path in the body:
 Only `png`, `jpg`, `jpeg`, `webp` and `gif` are accepted, up to 5 MB each. The
 validator rejects undeclared references, duplicate names, symlinks and paths that
 escape the attachments directory. Never link to `attachments/` directly.
+The `icon` field accepts either a Font Awesome class (for example `fas fa-bug`)
+or an exported attachment path under `/assets/img/posts/<slug>/`; an icon path
+is rendered as the card and detail-page logo image.
 
 ## Updates
 

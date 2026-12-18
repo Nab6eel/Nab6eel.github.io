@@ -247,7 +247,7 @@ layout: default
         <div class="col-md-{{ card_body_col }}">
           <div class="card-body d-flex flex-column">
             <div class="feed-card__head">
-              <span class="feed-card__icon">{% include category-icon.html category=post.categories.first %}</span>
+              <span class="feed-card__icon">{% include category-icon.html category=post.categories.first post=post %}</span>
               <h1 class="card-title my-2 mt-md-0">{{ post.title }}</h1>
             </div>
 

@@ -6,6 +6,30 @@
       "sha256": "d0406591450c08130c17f0d7c91842f0f5332fe88c40e000d6a79df736bbf556",
       "slug": "htb-cctv"
     },
+    "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
+      "category": "CVE",
+      "date": "2026-12-17",
+      "sha256": "79a6633d8b6f35ea2440c7d3ab950ce6307f59ad3f805049aff33b255ea93abc",
+      "slug": "cve-2026-154672-open-webui-terminal-proxy-policy-path"
+    },
+    "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
+      "category": "CVE",
+      "date": "2026-12-17",
+      "sha256": "147783474ba1e2e866ab8cd8a995502d73bba18b1f4e010272870776a547c358",
+      "slug": "cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
+    },
+    "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
+      "category": "CVE",
+      "date": "2026-12-17",
+      "sha256": "bd347ea12fddaca77e7cbf348106d1cccb05be6b168aa6fae46304263999db88",
+      "slug": "cve-2026-154792-open-webui-channels-notes-token-connection"
+    },
+    "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md": {
+      "category": "CVE",
+      "date": "2026-12-17",
+      "sha256": "e7d9861caec8e62c5d28343dc646f9dece87a3624436d5a55eb8a9702690f6ca",
+      "slug": "cve-2026-154795-open-webui-pending-files-feed"
+    },
     "_posts/2026-12-18-dpy-aescrypt.md": {
       "category": "Tools",
       "date": "2026-12-18",
@@ -14,6 +38,18 @@
     }
   },
   "attachments": {
+    "assets/img/posts/cve-2026-154672-open-webui-terminal-proxy-policy-path/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/cve-2026-154792-open-webui-channels-notes-token-connection/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/cve-2026-154795-open-webui-pending-files-feed/openwebui-logo.png": {
+      "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
     "assets/img/posts/htb-cctv/cctv-01.png": {
       "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
     },

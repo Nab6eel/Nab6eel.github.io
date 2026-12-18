@@ -8,6 +8,15 @@
     {% unless _first == '/' %}{% assign _src = '/' | append: _src %}{% endunless %}
   {% endunless %}
   <img class="card-thumb" src="{{ _src }}" alt="" loading="lazy">
+{% elsif _post.icon contains '/' %}
+  {% assign _src = _post.icon %}
+  {% unless _src contains '://' %}
+    {% assign _base = site.baseurl | remove: '/' %}
+    {% assign _src = _src | remove: _base | replace: '///', '/' | replace: '//', '/' %}
+    {% assign _first = _src | slice: 0 %}
+    {% unless _first == '/' %}{% assign _src = '/' | append: _src %}{% endunless %}
+  {% endunless %}
+  <img class="card-thumb" src="{{ _src }}" alt="" loading="lazy">
 {% elsif _post.icon %}
   <i class="{{ _post.icon }}" aria-hidden="true"></i>
 {% else %}
