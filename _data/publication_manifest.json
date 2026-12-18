@@ -9,7 +9,7 @@
     "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "b99f4958e9fe50c1e139c2734148236f5b4d0ad27601dceca5d52157f888a5b3",
+      "sha256": "175f34612297d23b80074a4c497c96cd0f06cad84d26b196727d57e07193e81e",
       "slug": "cve-2026-154672-open-webui-terminal-proxy-policy-path"
     },
     "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
@@ -41,6 +41,12 @@
       "date": "2026-12-18",
       "sha256": "43d9f5bc0551f7859dd8ca14e7d10045608408936a10098ef3883abf1738710b",
       "slug": "htb-pentest-notes"
+    },
+    "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md": {
+      "category": "POC",
+      "date": "2026-12-18",
+      "sha256": "952c51309e5987810ad6a7cd0a3d6fdf70dd04f3a2d58de53cb1ae989d012515",
+      "slug": "poc-154672-terminal-policy-proxy-bypass"
     },
     "_posts/2026-12-18-poc-154795-pending-files-stream.md": {
       "category": "POC",
