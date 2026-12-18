@@ -17,24 +17,6 @@ layout: default
         <a class="btn btn-outline-secondary" href="https://github.com/{{ site.github.username }}" rel="me noopener" target="_blank">GitHub</a>
       {% endif %}
     </div>
-
-    <p class="home-record">
-      {% assign cve_count = site.categories.CVE | size %}
-      {% assign security_count = site.categories.Security | size %}
-      {% assign research_count = site.categories.Research | size %}
-      {% assign development_count = site.categories.Development | size %}
-      {% assign poc_count = site.categories.POC | size %}
-      {% assign walkthrough_count = site.categories.Walkthroughs | size %}
-      {% assign tool_count = site.categories.Tools | size %}
-      <span><strong>{{ cve_count }}</strong> CVE record{% if cve_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ security_count }}</strong> security write-up{% if security_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ research_count }}</strong> research article{% if research_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ development_count }}</strong> development article{% if development_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ poc_count }}</strong> POC{% if poc_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ walkthrough_count }}</strong> walkthrough{% if walkthrough_count != 1 %}s{% endif %}</span>
-      <span><strong>{{ tool_count }}</strong> tool note{% if tool_count != 1 %}s{% endif %}</span>
-    </p>
-    <p class="home-record__note">Counts include only publicly disclosed records on this site.</p>
   </section>
 
   {% assign featured_posts = '' | split: '' %}
@@ -106,17 +88,49 @@ layout: default
 
   <section class="home-section">
     <header class="home-section__head">
-      <h2>Research focus</h2>
+      <h2>Research output</h2>
     </header>
+    {% assign cve_count = site.categories.CVE | size %}
+    {% assign security_count = site.categories.Security | size %}
+    {% assign research_count = site.categories.Research | size %}
+    {% assign development_count = site.categories.Development | size %}
+    {% assign poc_count = site.categories.POC | size %}
+    {% assign walkthrough_count = site.categories.Walkthroughs | size %}
+    {% assign tool_count = site.categories.Tools | size %}
     <div class="focus-grid">
-      {% for item in site.data.home.focus %}
-        <div class="focus-card">
-          <i class="{{ item.icon | default: 'fas fa-file-lines' }}" aria-hidden="true"></i>
-          <h3>{{ item.title }}</h3>
-          <p>{{ item.text }}</p>
-        </div>
-      {% endfor %}
+      <div class="focus-card">
+        <i class="fas fa-file-shield" aria-hidden="true"></i>
+        <h3>Disclosure</h3>
+        <ul class="focus-stats">
+          <li><strong>{{ cve_count }}</strong> CVE record{% if cve_count != 1 %}s{% endif %}</li>
+          <li><strong>{{ security_count }}</strong> security write-up{% if security_count != 1 %}s{% endif %}</li>
+        </ul>
+      </div>
+      <div class="focus-card">
+        <i class="fas fa-flask" aria-hidden="true"></i>
+        <h3>Research</h3>
+        <ul class="focus-stats">
+          <li><strong>{{ research_count }}</strong> research article{% if research_count != 1 %}s{% endif %}</li>
+          <li><strong>{{ poc_count }}</strong> POC{% if poc_count != 1 %}s{% endif %}</li>
+        </ul>
+      </div>
+      <div class="focus-card">
+        <i class="fas fa-flag" aria-hidden="true"></i>
+        <h3>Walkthroughs</h3>
+        <ul class="focus-stats">
+          <li><strong>{{ walkthrough_count }}</strong> walkthrough{% if walkthrough_count != 1 %}s{% endif %}</li>
+        </ul>
+      </div>
+      <div class="focus-card">
+        <i class="fas fa-code" aria-hidden="true"></i>
+        <h3>Development</h3>
+        <ul class="focus-stats">
+          <li><strong>{{ development_count }}</strong> development article{% if development_count != 1 %}s{% endif %}</li>
+          <li><strong>{{ tool_count }}</strong> tool note{% if tool_count != 1 %}s{% endif %}</li>
+        </ul>
+      </div>
     </div>
+    <p class="home-record__note">Counts include only publicly disclosed records on this site.</p>
   </section>
 
   <section class="home-section home-connect">
