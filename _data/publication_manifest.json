@@ -27,7 +27,7 @@
     "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md": {
       "category": "CVE",
       "date": "2026-12-17",
-      "sha256": "2555c08bd523efa0d5db94dea3e4eac6d666a5688373d8c4ddd0708f8bb6221f",
+      "sha256": "c326d89025d973b3f2e099491b0a9efe035029eb0ea7aef884ef560e5b20071c",
       "slug": "cve-2026-154795-open-webui-pending-files-feed"
     },
     "_posts/2026-12-18-dpy-aescrypt.md": {
@@ -41,6 +41,12 @@
       "date": "2026-12-18",
       "sha256": "43d9f5bc0551f7859dd8ca14e7d10045608408936a10098ef3883abf1738710b",
       "slug": "htb-pentest-notes"
+    },
+    "_posts/2026-12-18-poc-154795-pending-files-stream.md": {
+      "category": "POC",
+      "date": "2026-12-18",
+      "sha256": "92f733db674cbb3f6cdc960b515a8e2c1caeecf8401bf6aa426ba77716b244bb",
+      "slug": "poc-154795-pending-files-stream"
     },
     "_posts/2026-12-18-poc-w4-message-edit-bypass.md": {
       "category": "POC",
