@@ -36,6 +36,12 @@
       "sha256": "337fbf5cf30d694ae2644ca20ffc592e5b12cf699060201bcf3af13b838d6d0c",
       "slug": "2026-03-08-htb-cctv"
     },
+    "_posts/2026-10-26-baby.md": {
+      "category": "Walkthroughs",
+      "date": "2026-10-26",
+      "sha256": "baf35e2b8df6ccc6c0d0c6aaef10339fcdcfe8b55382ebbd78858c65bd0f433a",
+      "slug": "baby"
+    },
     "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
       "category": "",
       "date": "2026-12-17",
@@ -92,6 +98,12 @@
     }
   },
   "attachments": {
+    "assets/img/posts/baby/cover.png": {
+      "sha256": "b163c6334a5fcef3bcd572ed58bf8f28d9f867a4fac1cad6e5e8ed8d7608c95c"
+    },
+    "assets/img/posts/baby/image.png": {
+      "sha256": "43fe6aa8126e7e9632ff89be8355b7fa37f70f5db2463b6547aefd8aa40b60a0"
+    },
     "assets/img/posts/cve-2026-154672-open-webui-terminal-proxy-policy-path/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
     },
