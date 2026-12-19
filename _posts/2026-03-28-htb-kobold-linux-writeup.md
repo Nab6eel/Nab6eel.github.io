@@ -2,6 +2,8 @@
 title: "HTB Kobold: Linux Machine Writeup"
 date: 2026-03-28 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2026-23744, mcpjam, mcp-inspector, docker-escape, mcp, golang, ssh, nmap, rustscan, subdomain-enumeration]
 description: "HTB Kobold Linux machine writeup: enumeration, MCPJam Inspector CVE-2026-23744 RCE via /api/mcp/connect, docker group privilege escalation, and docker escape to root."
 image:

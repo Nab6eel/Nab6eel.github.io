@@ -2,6 +2,8 @@
 title: "HTB Interpreter: Linux Machine Writeup"
 date: 2026-02-22 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2023-43208, cve-2023-37679, mirth-connect, java-deserialization, flask, ssti, eval, java-keystore, hashcat, pbkdf2, mysql, ssh, nmap, rustscan]
 description: "HTB Interpreter Linux machine writeup: enumeration, Mirth Connect CVE-2023-43208 pre-auth RCE via Java deserialization, MariaDB credential access, Java keystore password decryption, PBKDF2-HMAC-SHA256 hash cracking, and Flask eval SSTI privilege escalation to root."
 image:

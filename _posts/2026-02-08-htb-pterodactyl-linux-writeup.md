@@ -2,6 +2,8 @@
 title: "HTB Pterodactyl: Linux Machine Writeup"
 date: 2026-02-08 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2025-49132, cve-2025-6018, cve-2025-6019, pterodactyl-panel, pearcmd, php-deserialization, mariadb, ssh-cracking, udisksd, libblockdev, ssh, nmap, rustscan, ffuf]
 description: "HTB Pterodactyl Linux machine walkthrough: enumeration, Pterodactyl Panel CVE-2025-49132 PHP deserialization RCE, MariaDB credential access, SSH key cracking, and udisksd/libblockdev CVE-2025-6018/6019 privilege escalation to root."
 image:

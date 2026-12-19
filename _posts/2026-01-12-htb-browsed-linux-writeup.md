@@ -2,6 +2,8 @@
 title: "HTB Browsed: Linux Machine Writeup"
 date: 2026-01-12 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, bash-arithmetic-injection, chrome-extension, cors-bypass, pycache-poisoning, nginx, ssh, nmap, rustscan, dirsearch]
 description: "HTB Browsed Linux machine walkthrough :  enumeration, bash arithmetic injection RCE via /routines endpoint, Chrome extension CORS bypass for SSRF to localhost, and Python bytecode cache poisoning for root privilege escalation."
 image:

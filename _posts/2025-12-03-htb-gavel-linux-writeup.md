@@ -2,6 +2,8 @@
 title: "HTB Gavel: Linux Machine Writeup"
 date: 2025-12-03 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, sql-injection, pdo, git-dumper, hash-cracking, php-ini, gavel-util, ssh, nmap, rustscan, dirsearch, ffuf]
 description: "HTB Gavel Linux machine walkthrough :  enumeration, Git exposure via .git directory, PDO prepared statement SQL injection, bcrypt hash cracking, admin panel RCE, and gavel-util php.ini privilege escalation to root."
 image:

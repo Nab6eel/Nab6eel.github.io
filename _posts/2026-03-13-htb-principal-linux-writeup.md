@@ -2,6 +2,8 @@
 title: "HTB Principal: Linux Machine Writeup"
 date: 2026-03-13 00:00:00 +0530
 categories: [Walkthroughs]
+target_type: Machine
+os: Linux
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2026-29000, pac4j-jwt, jwt-bypass, jwe, rsa-oaep, ssh-ca, ssh-keygen, jetty, spring-boot, java, pac4j, authentication-bypass, ssh, nmap, rustscan]
 description: "HTB Principal Linux machine writeup: enumeration, pac4j-jwt CVE-2026-29000 authentication bypass via forged JWE token with ROLE_ADMIN, JWT signing key exposure, SSH CA key compromise, and root access via signed SSH certificate."
 image:
