@@ -18,6 +18,12 @@
       "sha256": "b9c5b9d8cb5ea91401d7493c1d2b78defb787027d18124b14a2b589e4112bc6c",
       "slug": "2025-10-26-thm-soupedecode"
     },
+    "_posts/2025-10-27-darkzero.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-27",
+      "sha256": "f9ab27decca847a9b854e4b4c68662fee97f7c4d05252fc4caa8609036bd5909",
+      "slug": "darkzero"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
       "date": "2026-03-08",
@@ -91,6 +97,9 @@
     },
     "assets/img/posts/cve-2026-154795-open-webui-pending-files-feed/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
+    },
+    "assets/img/posts/darkzero/cover.png": {
+      "sha256": "77fd425bcf7eae024585a0d67c0becfc6e060f70b9d40acadc4ad11626a47566"
     },
     "assets/img/posts/htb-cctv/cctv-01.png": {
       "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
