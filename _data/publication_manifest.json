@@ -1,19 +1,84 @@
 {
-  "articles": [
-    "_posts/2025-08-01-dpy-aescrypt.md",
-    "_posts/2025-10-26-thm-soupedecode.md",
-    "_posts/2026-03-08-htb-cctv.md",
-    "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md",
-    "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md",
-    "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md",
-    "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md",
-    "_posts/2026-12-18-dpy-aescrypt.md",
-    "_posts/2026-12-18-htb-pentest-notes.md",
-    "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md",
-    "_posts/2026-12-18-poc-154795-pending-files-stream.md",
-    "_posts/2026-12-18-poc-w4-message-edit-bypass.md",
-    "_posts/2026-12-19-htb-imagery.md"
-  ],
+  "articles": {
+    "_posts/2025-08-01-dpy-aescrypt.md": {
+      "category": "",
+      "date": "2025-08-01",
+      "sha256": "2f28ca3d2e79e17a8026f1d6c986d93ea800c3eb34641b5c1519b54f9dc52340",
+      "slug": "2025-08-01-dpy-aescrypt"
+    },
+    "_posts/2025-10-24-puppy.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-24",
+      "sha256": "f4ada45cfe5fe4023dd94f310035f8e403ccd1dc919c1e18c601c987bc8a7e48",
+      "slug": "puppy"
+    },
+    "_posts/2025-10-26-thm-soupedecode.md": {
+      "category": "",
+      "date": "2025-10-26",
+      "sha256": "b9c5b9d8cb5ea91401d7493c1d2b78defb787027d18124b14a2b589e4112bc6c",
+      "slug": "2025-10-26-thm-soupedecode"
+    },
+    "_posts/2026-03-08-htb-cctv.md": {
+      "category": "",
+      "date": "2026-03-08",
+      "sha256": "337fbf5cf30d694ae2644ca20ffc592e5b12cf699060201bcf3af13b838d6d0c",
+      "slug": "2026-03-08-htb-cctv"
+    },
+    "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
+      "category": "",
+      "date": "2026-12-17",
+      "sha256": "b99f4958e9fe50c1e139c2734148236f5b4d0ad27601dceca5d52157f888a5b3",
+      "slug": "2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path"
+    },
+    "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
+      "category": "",
+      "date": "2026-12-17",
+      "sha256": "1f29994d3d4e5432d654bbe406f476b8045e886e648c61730e3b186c0b18bf63",
+      "slug": "2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
+    },
+    "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
+      "category": "",
+      "date": "2026-12-17",
+      "sha256": "7a814b3188d88d81e45986469be9c926bf2b14d7e9db1b5b5cb3859e1ac9eb60",
+      "slug": "2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection"
+    },
+    "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md": {
+      "category": "",
+      "date": "2026-12-17",
+      "sha256": "2555c08bd523efa0d5db94dea3e4eac6d666a5688373d8c4ddd0708f8bb6221f",
+      "slug": "2026-12-17-cve-2026-154795-open-webui-pending-files-feed"
+    },
+    "_posts/2026-12-18-htb-pentest-notes.md": {
+      "category": "",
+      "date": "2026-12-18",
+      "sha256": "211e0b2d0572e72a0cfbd96395365cce0eb3a492acfdd2e9f721b0b6c14a51cf",
+      "slug": "2026-12-18-htb-pentest-notes"
+    },
+    "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md": {
+      "category": "",
+      "date": "2026-12-18",
+      "sha256": "7cd182a08926b0ac1b51d7a9bcc913205cfa0e8a9a18baf0ea7e1231504fccb1",
+      "slug": "2026-12-18-poc-154672-terminal-policy-proxy-bypass"
+    },
+    "_posts/2026-12-18-poc-154795-pending-files-stream.md": {
+      "category": "",
+      "date": "2026-12-18",
+      "sha256": "7bc1d7620b70c00c280133f0c733d4331763ba1bff760f400b058a1249dfce7f",
+      "slug": "2026-12-18-poc-154795-pending-files-stream"
+    },
+    "_posts/2026-12-18-poc-w4-message-edit-bypass.md": {
+      "category": "",
+      "date": "2026-12-18",
+      "sha256": "ca0eae1798130c9c05f4f8d09f7e9615eea2cf5a604bc9f6a4261f4a2c3d3eda",
+      "slug": "2026-12-18-poc-w4-message-edit-bypass"
+    },
+    "_posts/2026-12-19-htb-imagery.md": {
+      "category": "",
+      "date": "2026-12-19",
+      "sha256": "421104fc69d1045201a534ec36187a5d978d91b2ecbd8c0e641fb531f9d52fd5",
+      "slug": "2026-12-19-htb-imagery"
+    }
+  },
   "attachments": {
     "assets/img/posts/cve-2026-154672-open-webui-terminal-proxy-policy-path/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
@@ -164,6 +229,27 @@
     },
     "assets/img/posts/poc-w4-message-edit-bypass/w4-03.png": {
       "sha256": "a47b7779b38f8dc36ff4c4cecd3a4782de359e445d6a632e95f833ff530180cd"
+    },
+    "assets/img/posts/puppy/cover.png": {
+      "sha256": "1c87bbcc00b8bf321e0ee3ce118b88b22108598cee01c2840bce833fdeca9595"
+    },
+    "assets/img/posts/puppy/image_1.png": {
+      "sha256": "1886277a83405df779c4719d2453a5dd1668c7b086f96a03e874205363d6a307"
+    },
+    "assets/img/posts/puppy/image_2.png": {
+      "sha256": "6635ea5d7371ad372d3f1804cac340e2f36006cdd373fe4d01c45c1c965cffb6"
+    },
+    "assets/img/posts/puppy/image_3.png": {
+      "sha256": "204dcf7e1061f6a17869ec13fbaa924e317ac11ab44b368b7306a05588ae95f0"
+    },
+    "assets/img/posts/puppy/image_4.png": {
+      "sha256": "f4ad5d1947da1665bdc1229afbaf082233b80d245912f2c8f43f9267a0538216"
+    },
+    "assets/img/posts/puppy/image_5.png": {
+      "sha256": "176d54299f90d16533d9715996ebd2a13e69e46d42f57b44d9b91a7f0142b72e"
+    },
+    "assets/img/posts/puppy/image_6.png": {
+      "sha256": "27ab1464d95ff0baed47984a3f77a264200aeeec470d8304b545b075db0c0c57"
     },
     "assets/img/posts/thm-soupedecode/cover.png": {
       "sha256": "459c170b8575a925341a18c3b51fb19cb7a39721d891be6f4d84ae8534f25894"
