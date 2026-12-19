@@ -48,6 +48,12 @@
       "sha256": "01caffc80b21b0a673de71d81f69313a1bbfc500c92d771445cf16b91845fefc",
       "slug": "cicada"
     },
+    "_posts/2025-11-06-rustykey.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-06",
+      "sha256": "137021e88737da297a3bc8f3f2f594b939f9a3c71f75a81c886bc94f03c7a5b3",
+      "slug": "rustykey"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
       "date": "2026-03-08",
@@ -310,6 +316,45 @@
     },
     "assets/img/posts/puppy/image_6.png": {
       "sha256": "27ab1464d95ff0baed47984a3f77a264200aeeec470d8304b545b075db0c0c57"
+    },
+    "assets/img/posts/rustykey/cover.png": {
+      "sha256": "43c4d3ddd98a9775102b729107ae1c9314434e04e10ae43e2a0567ae4ed0dfa6"
+    },
+    "assets/img/posts/rustykey/image.png": {
+      "sha256": "b23cd502d4a695d51febc5f2c218518de6d45aeaa9ff5f0779946ab19de8f6f1"
+    },
+    "assets/img/posts/rustykey/image_1.png": {
+      "sha256": "ca1fb8056db165e3542f644b5a477cfaeab0be25f0e50d92005524337ef32ebb"
+    },
+    "assets/img/posts/rustykey/image_10.png": {
+      "sha256": "f1ff9870d686099f6f2b59b484e967cb32494daebee5c7eec796cab282f52b9a"
+    },
+    "assets/img/posts/rustykey/image_11.png": {
+      "sha256": "d835bf55f46a139644b8c35051e9c4d34d6173816881306907caa1a7bb318be0"
+    },
+    "assets/img/posts/rustykey/image_2.png": {
+      "sha256": "ee96997d94a277411dec7334eb4b487112de03fe6d2d6901ce713c38394b5160"
+    },
+    "assets/img/posts/rustykey/image_3.png": {
+      "sha256": "9d4488025a7463aceb03543f4cea3114b99129bef5ec7c8d8063519c77bd893a"
+    },
+    "assets/img/posts/rustykey/image_4.png": {
+      "sha256": "cd229f05639e7b3281efc05c7ef0c64d1bbccc54f8bdc14fe802bb4214df163d"
+    },
+    "assets/img/posts/rustykey/image_5.png": {
+      "sha256": "ec02cfe5d5d73abc7392971235d92f9e268ba8c16d50b25d5ae50578a5197760"
+    },
+    "assets/img/posts/rustykey/image_6.png": {
+      "sha256": "2e270bd6a1120d399716ae108dfdaac535a285c73a33d2b8f0da61e63d01b1a9"
+    },
+    "assets/img/posts/rustykey/image_7.png": {
+      "sha256": "ee96997d94a277411dec7334eb4b487112de03fe6d2d6901ce713c38394b5160"
+    },
+    "assets/img/posts/rustykey/image_8.png": {
+      "sha256": "3f5397b752c3ed6ee4a8fb82d0e597e6cbe77ded7ff41237003ab57a09d754b3"
+    },
+    "assets/img/posts/rustykey/image_9.png": {
+      "sha256": "d6204261203d6fe9e6ad062c46c258d4ed88f0dc01160b54717960e980ff6e52"
     },
     "assets/img/posts/signed/cover.png": {
       "sha256": "d75865f96d317ef9688f9d3bd0e60482f9d79c09e4688a98f2b03877df7cd0ac"
