@@ -78,6 +78,12 @@
       "sha256": "337fbf5cf30d694ae2644ca20ffc592e5b12cf699060201bcf3af13b838d6d0c",
       "slug": "2026-03-08-htb-cctv"
     },
+    "_posts/2026-03-12-forest.md": {
+      "category": "Walkthroughs",
+      "date": "2026-03-12",
+      "sha256": "f71ed4d9204de2e6bf395bee557acb57f7ebca3444a481aba39b63b1f85d575b",
+      "slug": "forest"
+    },
     "_posts/2026-10-26-baby.md": {
       "category": "Walkthroughs",
       "date": "2026-10-26",
@@ -205,6 +211,21 @@
     },
     "assets/img/posts/eighteen/image_2.png": {
       "sha256": "d1915793132a6b839622738e7a06ccaa03813b82a2f92cb941225b72ba03a8a6"
+    },
+    "assets/img/posts/forest/cover.png": {
+      "sha256": "2a319a0aa738a3cf5a998285287bc7246782ad73e2f9bafb8dc5ea7841165bd7"
+    },
+    "assets/img/posts/forest/image.png": {
+      "sha256": "6984969b69dd2c510e0c6346bc6613e4926b00a3244682ddb8a4fc93e400665d"
+    },
+    "assets/img/posts/forest/image_1.png": {
+      "sha256": "20fcddc22eedf84a5b3ece603dbe556df1046c675fcc40e85ced7c1d08d51a11"
+    },
+    "assets/img/posts/forest/image_2.png": {
+      "sha256": "9feffc0cbde9442866461b9b09c0ad3643b957ebad542b0af410b7f9641e19b8"
+    },
+    "assets/img/posts/forest/image_3.png": {
+      "sha256": "7905100c9cceb9171ce454be38087a04c257f2ee2db4a4bff92d4da220815422"
     },
     "assets/img/posts/htb-cctv/cctv-01.png": {
       "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
