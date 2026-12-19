@@ -589,6 +589,20 @@
   background: var(--sev-none-bg);
 }
 
+.cve-card-score {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.45rem;
+  border: var(--research-border);
+  border-radius: 4px;
+  font-family: var(--research-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
 /* CVE record -------------------------------------------------------------- */
 
 .cve-facts {

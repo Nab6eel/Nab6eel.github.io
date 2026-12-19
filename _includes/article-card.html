@@ -6,8 +6,10 @@
   </span>
   <div class="research-card__body">
     <div class="research-card__meta">
-      {% if post.cve.severity %}
-        <span class="severity severity--{{ post.cve.severity | downcase }}">{{ post.cve.severity }}</span>
+      {% capture _cve_meta %}{% include cve-card-meta.html post=post %}{% endcapture %}
+      {% assign _cve_meta = _cve_meta | strip %}
+      {% if _cve_meta != "" %}
+        {{ _cve_meta }}
       {% else %}
         <span class="research-card__category">{{ post.categories | first }}</span>
       {% endif %}
