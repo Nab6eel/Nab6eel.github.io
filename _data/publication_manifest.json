@@ -69,7 +69,7 @@
     "_posts/2026-12-19-htb-imagery.md": {
       "category": "Walkthroughs",
       "date": "2026-12-19",
-      "sha256": "78282682c6744a467aed8dd19b2b6fa6e8cdc30336c45fed56e46ecc1b87bec3",
+      "sha256": "d5d4040958f22e86b481f0dba9e2411e91560cffa9dd2457b4d8d88557d4e1c4",
       "slug": "htb-imagery"
     }
   },
@@ -136,6 +136,9 @@
     },
     "assets/img/posts/htb-imagery/Screenshot_2025-07-18_at_10-27-24_Image_Gallery.png": {
       "sha256": "da82d495d191cd1b8fa7bb03afb0600f22b37bb5b317343368bef1c118ece8a5"
+    },
+    "assets/img/posts/htb-imagery/cover.png": {
+      "sha256": "bff22a7c58e7e4868df606e6d39eb691eed667fb18c277605823a67a1b52d30c"
     },
     "assets/img/posts/htb-imagery/e78a47ac-6f54-40cf-8ea1-dee6e68457d5.png": {
       "sha256": "126a673a05f10bef9cea3b40b46955bba72979234bd8589e48a65efa4b9934eb"
