@@ -18,6 +18,12 @@
       "sha256": "28f4349b9214aa2c921ba29c12b01af83ac6dbd30d4558c7ddd04964e8d8e69a",
       "slug": "puppy"
     },
+    "_posts/2025-10-24-voleur.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-24",
+      "sha256": "6d097d2053c635bf848cf2bab79ed281ef703478ae6742d5cff8497f59591170",
+      "slug": "voleur"
+    },
     "_posts/2025-10-26-thm-soupedecode.md": {
       "category": "",
       "date": "2025-10-26",
@@ -298,6 +304,27 @@
     },
     "assets/img/posts/thm-soupedecode/cover.png": {
       "sha256": "459c170b8575a925341a18c3b51fb19cb7a39721d891be6f4d84ae8534f25894"
+    },
+    "assets/img/posts/voleur/cover.png": {
+      "sha256": "06f2ce1ad65ea0d0992764a2648a3d4ecb295a0cd4d7066be7a79046fdf8e34e"
+    },
+    "assets/img/posts/voleur/image.png": {
+      "sha256": "9abb5ff0e64dbc9fa35f8598a900dc8fb1553b960436e2312509a4504523e56c"
+    },
+    "assets/img/posts/voleur/image_1.png": {
+      "sha256": "91e6028ca0f2fbad6d7b68611350166db7d61491f379e1e9ade178445f030171"
+    },
+    "assets/img/posts/voleur/image_2.png": {
+      "sha256": "84d125e526868114df593ec91d6115e72cd0a76d835fe33351f29ba1e1ae0a3a"
+    },
+    "assets/img/posts/voleur/image_3.png": {
+      "sha256": "7a230dcce3e6a3da1583bbafaaca94824b0c08b3f0a8bebf049e1a6639c665c3"
+    },
+    "assets/img/posts/voleur/image_4.png": {
+      "sha256": "46f56e1882a99d6bfffe885dbc3c29cc049fee4dfd964cb228085afbbf260953"
+    },
+    "assets/img/posts/voleur/image_5.png": {
+      "sha256": "db764e18d8d86c32fef24a48f504193481c116066bca5b7746c5f9729730c809"
     }
   },
   "version": 1
