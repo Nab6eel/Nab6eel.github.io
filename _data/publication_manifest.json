@@ -30,6 +30,12 @@
       "sha256": "893d68e7751a30e85561d2a1384cb43018134c85663667d172d30f58d6cad956",
       "slug": "darkzero"
     },
+    "_posts/2025-10-31-cicada.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-31",
+      "sha256": "01caffc80b21b0a673de71d81f69313a1bbfc500c92d771445cf16b91845fefc",
+      "slug": "cicada"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
       "date": "2026-03-08",
@@ -103,6 +109,12 @@
     },
     "assets/img/posts/baby/image.png": {
       "sha256": "43fe6aa8126e7e9632ff89be8355b7fa37f70f5db2463b6547aefd8aa40b60a0"
+    },
+    "assets/img/posts/cicada/cover.png": {
+      "sha256": "682fa75b3153fa2adcde2fe09230f3b49511bb43aba30a71e4c890ac327e0ea6"
+    },
+    "assets/img/posts/cicada/image.png": {
+      "sha256": "88b25a7bc302a8f1f94c778e1d0859cb9e31cd0870c8b7dd418e098323f57b13"
     },
     "assets/img/posts/cve-2026-154672-open-webui-terminal-proxy-policy-path/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
