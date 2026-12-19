@@ -4,6 +4,7 @@ date: 2025-09-20 00:00:00 +0530
 categories: [Walkthroughs]
 target_type: Machine
 os: Linux
+difficulty: Easy
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2025-32463, sudo, ike, tftp, ssh, nmap]
 description: "HTB Expressway Linux machine walkthrough: enumeration, IKE hash cracking, SSH access, and sudo CVE-2025-32463 privilege escalation to root."
 image:

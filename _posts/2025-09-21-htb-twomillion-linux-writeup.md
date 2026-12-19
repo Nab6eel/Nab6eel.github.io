@@ -4,6 +4,7 @@ date: 2025-09-21 00:00:00 +0530
 categories: [Walkthroughs]
 target_type: Machine
 os: Linux
+difficulty: Easy
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2023-0386, overlayfs, api, command-injection, vpn, ssh, nmap]
 description: "HTB TwoMillion Linux machine walkthrough: invite code generation, API admin escalation, VPN command injection, SSH access, and OverlayFS CVE-2023-0386 privilege escalation to root."
 image:

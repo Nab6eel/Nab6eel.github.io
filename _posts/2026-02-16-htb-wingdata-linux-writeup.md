@@ -4,6 +4,7 @@ date: 2026-02-16 00:00:00 +0530
 categories: [Walkthroughs]
 target_type: Machine
 os: Linux
+difficulty: Easy
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2025-47812, wing-ftp-server, wingftp, ftp-rce, sha256-salted-hash, john-the-ripper, tar-symlink, sudoers, backup-script, cve-2025-4138, cve-2025-4330, ftp, ssh, nmap, rustscan, ffuf]
 description: "HTB WingData Linux machine writeup: enumeration, Wing FTP Server CVE-2025-47812 RCE via loginok.html, SHA256 salted hash cracking, and Wing FTP backup script tar symlink vulnerability (CVE-2025-4138/CVE-2025-4330) privilege escalation to root."
 image:

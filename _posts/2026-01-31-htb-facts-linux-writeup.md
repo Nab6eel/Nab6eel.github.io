@@ -4,6 +4,7 @@ date: 2026-01-31 00:00:00 +0530
 categories: [Walkthroughs]
 target_type: Machine
 os: Linux
+difficulty: Easy
 tags: [htb, linux, walkthrough, privilege-escalation, lfi, minio, camaleon-cms, cve-2024-46987, ssh-key-cracking, facter, gtfobins, ssh, nmap, rustscan]
 description: "HTB Facts Linux machine walkthrough :  enumeration, Camaleon CMS LFI via CVE-2024-46987, SSH key cracking with John, and facter GTFOBins privilege escalation to root."
 image:

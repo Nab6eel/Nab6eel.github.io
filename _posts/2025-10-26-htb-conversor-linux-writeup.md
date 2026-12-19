@@ -4,6 +4,7 @@ date: 2025-10-26 00:00:00 +0530
 categories: [Walkthroughs]
 target_type: Machine
 os: Linux
+difficulty: Easy
 tags: [htb, linux, walkthrough, privilege-escalation, cve-2024-48990, needrestart, xslt, rce, xxe, lfi, xss, ssh, nmap, rustscan]
 description: "HTB Conversor Linux machine walkthrough :  enumeration, XSLT RCE via lxml, cronjob exploitation, MD5 hash cracking, and needrestart CVE-2024-48990 privilege escalation to root."
 image:

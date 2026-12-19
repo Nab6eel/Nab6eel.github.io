@@ -9,7 +9,7 @@
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "Walkthroughs",
       "date": "2026-03-08",
-      "sha256": "4bab84a5d8fe8e0507fa00e8ddd5b6960341afa243a85249be429b362c1e8cc4",
+      "sha256": "337fbf5cf30d694ae2644ca20ffc592e5b12cf699060201bcf3af13b838d6d0c",
       "slug": "htb-cctv"
     },
     "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
@@ -45,7 +45,7 @@
     "_posts/2026-12-18-htb-pentest-notes.md": {
       "category": "Walkthroughs",
       "date": "2026-12-18",
-      "sha256": "0ea58a1a7cc9c7569397557b2acde16a8d3bb05db954d84ad0770ea955bd6199",
+      "sha256": "211e0b2d0572e72a0cfbd96395365cce0eb3a492acfdd2e9f721b0b6c14a51cf",
       "slug": "htb-pentest-notes"
     },
     "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md": {
@@ -69,7 +69,7 @@
     "_posts/2026-12-19-htb-imagery.md": {
       "category": "Walkthroughs",
       "date": "2026-12-19",
-      "sha256": "04dee838857d03ef663954ed41ab26847bc1ea2d8ca3416159da73c1830a2a53",
+      "sha256": "421104fc69d1045201a534ec36187a5d978d91b2ecbd8c0e641fb531f9d52fd5",
       "slug": "htb-imagery"
     }
   },

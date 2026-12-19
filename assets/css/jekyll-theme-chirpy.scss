@@ -626,6 +626,10 @@
   vertical-align: middle;
 }
 
+.research-card__body > .target-badge {
+  align-self: flex-start;
+}
+
 .poc-card {
   display: flex;
   align-items: center;
