@@ -18,9 +18,10 @@ tags:
 - privilege-escalation
 author: Nab6eel
 layout: post
+image: /assets/img/posts/htb-imagery/image_1.png
 ---
 
-This is my first htb machine which is builded for just fun and understanding i learned most stuffs while building becase i builded this as starting pointof my journey and htb accepted it as their own and keep the fuel on :)
+This is my first htb machine which is built for just fun and understanding i learned most stuff while building because i built this as starting point of my journey and htb accepted it as their own and keep the fuel on :)
 
 ## Introduction
 
