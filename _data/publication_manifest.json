@@ -30,6 +30,12 @@
       "sha256": "6d097d2053c635bf848cf2bab79ed281ef703478ae6742d5cff8497f59591170",
       "slug": "voleur"
     },
+    "_posts/2025-10-25-retro.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-25",
+      "sha256": "44857bdbc317a9c4035822eeca627fdb854877964e9813fd019a3c5e4adb14bb",
+      "slug": "retro"
+    },
     "_posts/2025-10-26-thm-soupedecode.md": {
       "category": "",
       "date": "2025-10-26",
@@ -41,6 +47,12 @@
       "date": "2025-10-27",
       "sha256": "893d68e7751a30e85561d2a1384cb43018134c85663667d172d30f58d6cad956",
       "slug": "darkzero"
+    },
+    "_posts/2025-10-29-escapetwo.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-29",
+      "sha256": "c4d4e8d1ed2e5fba44ae1b3957ca5c05ed200253cf98c3a6a22e7d99a605d7bf",
+      "slug": "escapetwo"
     },
     "_posts/2025-10-31-cicada.md": {
       "category": "Walkthroughs",
@@ -54,11 +66,29 @@
       "sha256": "532d5034af200ef3fbfd5fb7ac3fbfc1918f8c2a83d28717c3767e5391cc5ce2",
       "slug": "certified"
     },
+    "_posts/2025-11-06-authority.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-06",
+      "sha256": "7f768fcd2a7059d300230d79009f66bee885a4f4689d8aa537aaf1d74c3358f2",
+      "slug": "authority"
+    },
     "_posts/2025-11-06-rustykey.md": {
       "category": "Walkthroughs",
       "date": "2025-11-06",
       "sha256": "137021e88737da297a3bc8f3f2f594b939f9a3c71f75a81c886bc94f03c7a5b3",
       "slug": "rustykey"
+    },
+    "_posts/2025-11-06-vulncicada.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-06",
+      "sha256": "4cd5883c983c78741eab6ace80bf13d2e0edd0ce5ef8dbee981e6f364e62563e",
+      "slug": "vulncicada"
+    },
+    "_posts/2025-11-15-tombwatcher.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-15",
+      "sha256": "26738839528b9eec0bd8dd3103406058ad495cc06524caec54c907fa8c114a6a",
+      "slug": "tombwatcher"
     },
     "_posts/2025-11-21-eighteen.md": {
       "category": "Walkthroughs",
@@ -71,6 +101,12 @@
       "date": "2025-12-07",
       "sha256": "37d9eedeedc329f7ed64a04bbd757b2d6a5bb51bbbae511e2ae96c6bfee1c0e1",
       "slug": "monitorsfour"
+    },
+    "_posts/2026-01-25-overwatch.md": {
+      "category": "Walkthroughs",
+      "date": "2026-01-25",
+      "sha256": "afe3ea451ce12df6a3cf530a29279f6707e053489c5bf8cc9a2e383b5641e787",
+      "slug": "overwatch"
     },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
@@ -146,6 +182,39 @@
     }
   },
   "attachments": {
+    "assets/img/posts/authority/cover.png": {
+      "sha256": "a14ca0f34d6a7315325c4cd8cb7f4b45b3f0c33634e26bac1c5911367f838584"
+    },
+    "assets/img/posts/authority/image.png": {
+      "sha256": "6895935f9ba7ef54cee1354ec3f7f786358c95333c34b96198b9d442500b3506"
+    },
+    "assets/img/posts/authority/image_1.png": {
+      "sha256": "86b822511c68144860172346df4f9d5c37fd93e120ccb82c977f0c38bbc75155"
+    },
+    "assets/img/posts/authority/image_2.png": {
+      "sha256": "1822e6c81224e58007ba10e7bc94519e051778b5190d639b0a7c54cbedbb3854"
+    },
+    "assets/img/posts/authority/image_3.png": {
+      "sha256": "c0cfa40eda3740fbf7d88fddb60d96ab8240593e75c706ce694b16e27ce8c83b"
+    },
+    "assets/img/posts/authority/image_4.png": {
+      "sha256": "e7c8237c2b226ac37970dd2e2ed828b221fdd38128b8ec3187109185809b675c"
+    },
+    "assets/img/posts/authority/image_5.png": {
+      "sha256": "c4210d962fa09812c767920c132f5e0e5eb5f5791f4ec13a4b044e92fa3d23e8"
+    },
+    "assets/img/posts/authority/image_6.png": {
+      "sha256": "8b97fb4a889bfb36d5d0deb6a3d45b0f6efa20c6e545c21fdd3ec54e54e57197"
+    },
+    "assets/img/posts/authority/image_7.png": {
+      "sha256": "ec9c89ce8fba317a4414e8b59afb7b8dbd8365449de964e2b6ec813d10670a7c"
+    },
+    "assets/img/posts/authority/image_8.png": {
+      "sha256": "6cf0900b7c293750df8243e5aa6dcc21f3e19dc3623d4ee7d359e42cdf87a5ff"
+    },
+    "assets/img/posts/authority/image_9.png": {
+      "sha256": "d2cb46375d22d5a095ca46e2f3826e5735cbe1af0f918914253a57044a872bbf"
+    },
     "assets/img/posts/baby/cover.png": {
       "sha256": "b163c6334a5fcef3bcd572ed58bf8f28d9f867a4fac1cad6e5e8ed8d7608c95c"
     },
@@ -211,6 +280,24 @@
     },
     "assets/img/posts/eighteen/image_2.png": {
       "sha256": "d1915793132a6b839622738e7a06ccaa03813b82a2f92cb941225b72ba03a8a6"
+    },
+    "assets/img/posts/escapetwo/cover.png": {
+      "sha256": "053db92ec4ab8478e161caae951172e19ce47595445ae1ddcb601fb04fe91d3b"
+    },
+    "assets/img/posts/escapetwo/image.png": {
+      "sha256": "c9a9e44f314f9bd1ff8afabafffd7242d2c15911b30bc2cfe0e100363511b762"
+    },
+    "assets/img/posts/escapetwo/image_1.png": {
+      "sha256": "07e465fbd588ffd16854efe19f0f73050b9c94f7cc7f8e1f767b53e2617629a1"
+    },
+    "assets/img/posts/escapetwo/image_2.png": {
+      "sha256": "4769cdd192b1b2e3d30bb1de2a7f36d3fd4c07aa30ea83f27d6e5ae84d709c29"
+    },
+    "assets/img/posts/escapetwo/image_3.png": {
+      "sha256": "6fafdbc534eff45460876a85098c5c5da1bcd41f02c01a7c6e0b38d7e1553f45"
+    },
+    "assets/img/posts/escapetwo/image_4.png": {
+      "sha256": "37a271b1750057f77da16bb94af5dfc221a4e591fdab69667e4c7bd9dc6d9a02"
     },
     "assets/img/posts/forest/cover.png": {
       "sha256": "2a319a0aa738a3cf5a998285287bc7246782ad73e2f9bafb8dc5ea7841165bd7"
@@ -374,6 +461,24 @@
     "assets/img/posts/monitorsfour/image_7.png": {
       "sha256": "31219d2de52315dc9f1fc85647d97dd8e0ba4c8606818b20ee13f1caf8e2c70e"
     },
+    "assets/img/posts/overwatch/Screenshot_2026-01-25_161101.png": {
+      "sha256": "107f7aebebf6d013b49e16f4ac2dc56e9590857cd2a9215971cc21045b3f539e"
+    },
+    "assets/img/posts/overwatch/cover.png": {
+      "sha256": "26f8d8f54606b1830d56c90efd9ee3fba08b1f65266f0937d16a8702bbcff647"
+    },
+    "assets/img/posts/overwatch/image.png": {
+      "sha256": "0ce947276c0e4e44d45814424766468476a79d89d3f1ae0a18e287bcf0f03845"
+    },
+    "assets/img/posts/overwatch/image_1.png": {
+      "sha256": "0098b52f9c0d6eab4afbb8f4054511d50cfd9290c2915d10d85ab7067081ba51"
+    },
+    "assets/img/posts/overwatch/image_2.png": {
+      "sha256": "f4e4a92f1f84062741132cf8cd36b1594dad71ca2a861023f54706ed5f17ee06"
+    },
+    "assets/img/posts/overwatch/image_3.png": {
+      "sha256": "00dae8312a9df18b3fb77ad00ed141c1c626d6093b3be569d7f1009fe6583e0d"
+    },
     "assets/img/posts/poc-154672-terminal-policy-proxy-bypass/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
     },
@@ -412,6 +517,9 @@
     },
     "assets/img/posts/puppy/image_6.png": {
       "sha256": "27ab1464d95ff0baed47984a3f77a264200aeeec470d8304b545b075db0c0c57"
+    },
+    "assets/img/posts/retro/cover.png": {
+      "sha256": "17cc9c64d5130aeed9e1ddc1fcab53e30776f57dfe31d1062c64b9d09701ad37"
     },
     "assets/img/posts/rustykey/cover.png": {
       "sha256": "43c4d3ddd98a9775102b729107ae1c9314434e04e10ae43e2a0567ae4ed0dfa6"
@@ -461,6 +569,33 @@
     "assets/img/posts/thm-soupedecode/cover.png": {
       "sha256": "459c170b8575a925341a18c3b51fb19cb7a39721d891be6f4d84ae8534f25894"
     },
+    "assets/img/posts/tombwatcher/cover.png": {
+      "sha256": "1fdf45e2fa4492a0dbdf0c4bdc959c533f3f97dfa90113f38d339e6026b04858"
+    },
+    "assets/img/posts/tombwatcher/image.png": {
+      "sha256": "722438318bbcbe14c83bcf4ef408eba5ad90fd8ffb67670a78800fd0ea964051"
+    },
+    "assets/img/posts/tombwatcher/image_1.png": {
+      "sha256": "1f4f3c86c864359ebf4d5b3bb30090f17220910df2dd522e0f85be407309d703"
+    },
+    "assets/img/posts/tombwatcher/image_2.png": {
+      "sha256": "9db20e62f53f585deeb656be41e4411f8127be8da3cef11c4388e9dff554a8be"
+    },
+    "assets/img/posts/tombwatcher/image_3.png": {
+      "sha256": "e5ff31e914c019c4d1398d3e2f85a51f16923eaf5222837e74b807b92a9212f9"
+    },
+    "assets/img/posts/tombwatcher/image_4.png": {
+      "sha256": "f665b29e84b0057feaf5132e37ad8878cc7ede347b2a7173111e4bd16bf43cdf"
+    },
+    "assets/img/posts/tombwatcher/image_5.png": {
+      "sha256": "762e999e3c0d71e96d8b1f673a9992dd0b2d751af51588c3e44f1dd9f2b8f345"
+    },
+    "assets/img/posts/tombwatcher/image_6.png": {
+      "sha256": "9b4e6d65e97d569ba070a9ed0b72791b5305eaf5e129a397b08579cc5e43a9c1"
+    },
+    "assets/img/posts/tombwatcher/image_7.png": {
+      "sha256": "4a6acaf02ccc17f6d877c1577304d713193b418b6f99063f77f297fedd0d31a0"
+    },
     "assets/img/posts/voleur/cover.png": {
       "sha256": "06f2ce1ad65ea0d0992764a2648a3d4ecb295a0cd4d7066be7a79046fdf8e34e"
     },
@@ -481,6 +616,12 @@
     },
     "assets/img/posts/voleur/image_5.png": {
       "sha256": "db764e18d8d86c32fef24a48f504193481c116066bca5b7746c5f9729730c809"
+    },
+    "assets/img/posts/vulncicada/cover.png": {
+      "sha256": "9c30f36efcb078621f0bbf72b0980ee539373d64fb1c419aee67bbd5a74ae27c"
+    },
+    "assets/img/posts/vulncicada/image.png": {
+      "sha256": "932247405490df9c01b5832a47a7718cffb1c0597cda337ea7d09b4706e296d1"
     }
   },
   "version": 1
