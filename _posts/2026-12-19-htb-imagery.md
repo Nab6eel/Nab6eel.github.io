@@ -20,6 +20,8 @@ author: Nab6eel
 layout: post
 ---
 
+This is my first htb machine which is builded for just fun and understanding i learned most stuffs while building becase i builded this as starting pointof my journey and htb accepted it as their own and keep the fuel on :)
+
 ## Introduction
 
 Imagery is a well-built image management application: clean, usable, and seemingly secure. With a polished interface, limited exposed services, and modern tooling under the hood, it reflects the kind of system most teams would trust in production.
