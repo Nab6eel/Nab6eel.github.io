@@ -1,8 +1,8 @@
 ---
 title: 'THM Soupedecode: Windows AD Machine Writeup'
 description: 'THM Soupedecode Windows AD writeup: enumeration, password spray, user.txt, Pass-the-Hash, GetUserSPNs, cracked service account hashes, backup share and evil-winrm to root.'
-date: 2026-12-19
-last_modified_at: 2026-12-19
+date: 2025-10-26
+last_modified_at: 2025-10-26
 categories:
 - Walkthroughs
 tags:

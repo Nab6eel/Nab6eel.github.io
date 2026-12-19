@@ -1,84 +1,19 @@
 {
-  "articles": {
-    "_posts/2025-08-01-dpy-aescrypt.md": {
-      "category": "Tools",
-      "date": "2025-08-01",
-      "sha256": "2f28ca3d2e79e17a8026f1d6c986d93ea800c3eb34641b5c1519b54f9dc52340",
-      "slug": "dpy-aescrypt"
-    },
-    "_posts/2026-03-08-htb-cctv.md": {
-      "category": "Walkthroughs",
-      "date": "2026-03-08",
-      "sha256": "337fbf5cf30d694ae2644ca20ffc592e5b12cf699060201bcf3af13b838d6d0c",
-      "slug": "htb-cctv"
-    },
-    "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md": {
-      "category": "CVE",
-      "date": "2026-12-17",
-      "sha256": "b99f4958e9fe50c1e139c2734148236f5b4d0ad27601dceca5d52157f888a5b3",
-      "slug": "cve-2026-154672-open-webui-terminal-proxy-policy-path"
-    },
-    "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md": {
-      "category": "CVE",
-      "date": "2026-12-17",
-      "sha256": "1f29994d3d4e5432d654bbe406f476b8045e886e648c61730e3b186c0b18bf63",
-      "slug": "cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message"
-    },
-    "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md": {
-      "category": "CVE",
-      "date": "2026-12-17",
-      "sha256": "7a814b3188d88d81e45986469be9c926bf2b14d7e9db1b5b5cb3859e1ac9eb60",
-      "slug": "cve-2026-154792-open-webui-channels-notes-token-connection"
-    },
-    "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md": {
-      "category": "CVE",
-      "date": "2026-12-17",
-      "sha256": "2555c08bd523efa0d5db94dea3e4eac6d666a5688373d8c4ddd0708f8bb6221f",
-      "slug": "cve-2026-154795-open-webui-pending-files-feed"
-    },
-    "_posts/2026-12-18-dpy-aescrypt.md": {
-      "category": "Tools",
-      "date": "2026-12-18",
-      "sha256": "062dec61dcc202e89fadbed5153b90d54af080a2ff9839096a639b5681a633bb",
-      "slug": "dpy-aescrypt"
-    },
-    "_posts/2026-12-18-htb-pentest-notes.md": {
-      "category": "Walkthroughs",
-      "date": "2026-12-18",
-      "sha256": "211e0b2d0572e72a0cfbd96395365cce0eb3a492acfdd2e9f721b0b6c14a51cf",
-      "slug": "htb-pentest-notes"
-    },
-    "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md": {
-      "category": "POC",
-      "date": "2026-12-18",
-      "sha256": "7cd182a08926b0ac1b51d7a9bcc913205cfa0e8a9a18baf0ea7e1231504fccb1",
-      "slug": "poc-154672-terminal-policy-proxy-bypass"
-    },
-    "_posts/2026-12-18-poc-154795-pending-files-stream.md": {
-      "category": "POC",
-      "date": "2026-12-18",
-      "sha256": "7bc1d7620b70c00c280133f0c733d4331763ba1bff760f400b058a1249dfce7f",
-      "slug": "poc-154795-pending-files-stream"
-    },
-    "_posts/2026-12-18-poc-w4-message-edit-bypass.md": {
-      "category": "POC",
-      "date": "2026-12-18",
-      "sha256": "ca0eae1798130c9c05f4f8d09f7e9615eea2cf5a604bc9f6a4261f4a2c3d3eda",
-      "slug": "poc-w4-message-edit-bypass"
-    },
-    "_posts/2026-12-19-htb-imagery.md": {
-      "category": "Walkthroughs",
-      "date": "2026-12-19",
-      "sha256": "421104fc69d1045201a534ec36187a5d978d91b2ecbd8c0e641fb531f9d52fd5",
-      "slug": "htb-imagery"
-    },
-    "_posts/2026-12-19-thm-soupedecode.md": {
-      "category": "Walkthroughs",
-      "date": "2026-12-19",
-      "sha256": "ea719c61296fe33fb0943737dc64672128e0a417b0dd26bb53b2c3e79a7161dc",
-      "slug": "thm-soupedecode"
-    }
-  },
+  "articles": [
+    "_posts/2025-08-01-dpy-aescrypt.md",
+    "_posts/2025-10-26-thm-soupedecode.md",
+    "_posts/2026-03-08-htb-cctv.md",
+    "_posts/2026-12-17-cve-2026-154672-open-webui-terminal-proxy-policy-path.md",
+    "_posts/2026-12-17-cve-2026-154692-open-webui-chat-owner-rewrite-collaborator-message.md",
+    "_posts/2026-12-17-cve-2026-154792-open-webui-channels-notes-token-connection.md",
+    "_posts/2026-12-17-cve-2026-154795-open-webui-pending-files-feed.md",
+    "_posts/2026-12-18-dpy-aescrypt.md",
+    "_posts/2026-12-18-htb-pentest-notes.md",
+    "_posts/2026-12-18-poc-154672-terminal-policy-proxy-bypass.md",
+    "_posts/2026-12-18-poc-154795-pending-files-stream.md",
+    "_posts/2026-12-18-poc-w4-message-edit-bypass.md",
+    "_posts/2026-12-19-htb-imagery.md"
+  ],
   "attachments": {
     "assets/img/posts/cve-2026-154672-open-webui-terminal-proxy-policy-path/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
