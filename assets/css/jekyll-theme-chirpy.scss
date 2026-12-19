@@ -426,6 +426,10 @@
   flex-grow: 1;
 }
 
+.github-stats-line {
+  white-space: nowrap;
+}
+
 .github-stat {
   display: inline-block;
   border: var(--research-border);
