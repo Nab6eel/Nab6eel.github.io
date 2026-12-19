@@ -427,27 +427,37 @@
 }
 
 .github-stats-line {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   white-space: nowrap;
 }
 
 .github-stat {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   border: var(--research-border);
   border-radius: 9999px;
-  padding: 0.1rem 0.45rem;
-  vertical-align: middle;
+  padding: 0.05rem 0.5rem;
+  font-size: 0.82rem;
+  line-height: 1.35;
 }
 
 .github-stat img,
 .github-stat a img {
-  width: 1rem;
-  height: 1rem;
+  display: block;
+  width: 0.8rem;
+  height: 0.8rem;
 }
 
 .github-stat a {
-  display: inline-block;
-  width: 1rem;
-  height: 1rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+:root[data-bs-theme="dark"] .github-stat img {
+  filter: invert(1);
 }
 
 .research-card__id {

@@ -18,7 +18,7 @@
       <p class="research-card__desc">{{ post.description }}</p>
     {% endif %}
     {% if post.github_stats %}
-      <p class="research-card__desc github-stats-line"><span class="github-stat">{{ post.github_stats.stars }} <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/svgs/solid/star.svg" alt=""> stars</span>, <span class="github-stat">{{ post.github_stats.forks }} <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/svgs/solid/code-fork.svg" alt=""> forks</span></p>
+      <p class="research-card__desc github-stats-line"><span class="github-stat">{{ post.github_stats.stars }} <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/svgs/solid/star.svg" alt=""> stars</span> <span class="github-stat">{{ post.github_stats.forks }} <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/svgs/solid/code-fork.svg" alt=""> forks</span></p>
     {% endif %}
     {% if post.cve.id %}
       <span class="research-card__id">{{ post.cve.id }}</span>
