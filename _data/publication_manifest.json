@@ -71,6 +71,12 @@
       "date": "2026-12-19",
       "sha256": "421104fc69d1045201a534ec36187a5d978d91b2ecbd8c0e641fb531f9d52fd5",
       "slug": "htb-imagery"
+    },
+    "_posts/2026-12-19-thm-soupedecode.md": {
+      "category": "Walkthroughs",
+      "date": "2026-12-19",
+      "sha256": "ea719c61296fe33fb0943737dc64672128e0a417b0dd26bb53b2c3e79a7161dc",
+      "slug": "thm-soupedecode"
     }
   },
   "attachments": {
@@ -223,6 +229,9 @@
     },
     "assets/img/posts/poc-w4-message-edit-bypass/w4-03.png": {
       "sha256": "a47b7779b38f8dc36ff4c4cecd3a4782de359e445d6a632e95f833ff530180cd"
+    },
+    "assets/img/posts/thm-soupedecode/cover.png": {
+      "sha256": "459c170b8575a925341a18c3b51fb19cb7a39721d891be6f4d84ae8534f25894"
     }
   },
   "version": 1
