@@ -12,6 +12,12 @@
       "sha256": "3675b15f4a8ecbdedf35dbdf1c72241c0681cc9fde878acfa592becd73e80f2d",
       "slug": "signed"
     },
+    "_posts/2025-10-22-driver.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-22",
+      "sha256": "98fb4c484ebf26307aba0f83290aa598337f4c913a1cb96ba48c0e36a71b3c8d",
+      "slug": "driver"
+    },
     "_posts/2025-10-24-puppy.md": {
       "category": "Walkthroughs",
       "date": "2025-10-24",
@@ -136,6 +142,15 @@
     },
     "assets/img/posts/darkzero/cover.png": {
       "sha256": "77fd425bcf7eae024585a0d67c0becfc6e060f70b9d40acadc4ad11626a47566"
+    },
+    "assets/img/posts/driver/cover.png": {
+      "sha256": "9064b7605f24cc3fa7c389da03124c68a5a5d839c0dbeeb3426eed299da19fb4"
+    },
+    "assets/img/posts/driver/image.png": {
+      "sha256": "ac4119513d0217d3eeed0520d3b22fbf65b01805b2f7d7674c8cc0cdec1352b2"
+    },
+    "assets/img/posts/driver/image_1.png": {
+      "sha256": "ec9acbf96b2d54a7812482421576d2d8d7231046b9fbc4e855ab3f65b438972d"
     },
     "assets/img/posts/htb-cctv/cctv-01.png": {
       "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
