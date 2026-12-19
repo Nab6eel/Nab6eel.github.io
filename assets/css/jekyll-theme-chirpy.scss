@@ -428,6 +428,9 @@
 
 .github-stat {
   display: inline-block;
+  border: var(--research-border);
+  border-radius: 9999px;
+  padding: 0.15rem 0.55rem;
   vertical-align: middle;
 }
 
@@ -441,14 +444,6 @@
   display: block;
   width: 1rem;
   height: 1rem;
-}
-
-.github-stat-count {
-  display: inline-block;
-  border: var(--research-border);
-  border-radius: 9999px;
-  padding: 0.1rem 0.45rem;
-  vertical-align: middle;
 }
 
 .research-card__id {
