@@ -9,7 +9,7 @@
     "_posts/2025-10-12-signed.md": {
       "category": "Walkthroughs",
       "date": "2025-10-12",
-      "sha256": "1a6d68bcaa24d177b5f56babd54499a69a0d963fc9bd6ef30a65d0daf48d38e1",
+      "sha256": "3675b15f4a8ecbdedf35dbdf1c72241c0681cc9fde878acfa592becd73e80f2d",
       "slug": "signed"
     },
     "_posts/2025-10-24-puppy.md": {
@@ -27,7 +27,7 @@
     "_posts/2025-10-27-darkzero.md": {
       "category": "Walkthroughs",
       "date": "2025-10-27",
-      "sha256": "9fb2b961d1719cb190596568ee7d1f59337cf23ceaef92728b7ba82aa371a40d",
+      "sha256": "893d68e7751a30e85561d2a1384cb43018134c85663667d172d30f58d6cad956",
       "slug": "darkzero"
     },
     "_posts/2026-03-08-htb-cctv.md": {
