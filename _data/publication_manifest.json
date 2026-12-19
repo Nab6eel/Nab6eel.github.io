@@ -66,6 +66,12 @@
       "sha256": "4e9ee53ba5a4705e87c4d0f3ce361dcef9b1a9c64ecaf1847d877041b9dc6867",
       "slug": "eighteen"
     },
+    "_posts/2025-12-07-monitorsfour.md": {
+      "category": "Walkthroughs",
+      "date": "2025-12-07",
+      "sha256": "37d9eedeedc329f7ed64a04bbd757b2d6a5bb51bbbae511e2ae96c6bfee1c0e1",
+      "slug": "monitorsfour"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
       "date": "2026-03-08",
@@ -319,6 +325,33 @@
     },
     "assets/img/posts/htb-pentest-notes/pentest-notes-07.png": {
       "sha256": "ac2974d5968f597247264a8cfcd3a69db769095da4190a23195a350dea31cc84"
+    },
+    "assets/img/posts/monitorsfour/cover.png": {
+      "sha256": "97072155221e35fe80eef2ff10fe2d5743a53b42284f410de031659dca348c6e"
+    },
+    "assets/img/posts/monitorsfour/image.png": {
+      "sha256": "deab602f624520cfcff0d620c9be823fbe4cf9fbf3d22a4ef01bec84c50f784d"
+    },
+    "assets/img/posts/monitorsfour/image_1.png": {
+      "sha256": "069dff8c406eca93a817bd17b74e3814ed3b832401fbcdd3b6b8be49fbb11f59"
+    },
+    "assets/img/posts/monitorsfour/image_2.png": {
+      "sha256": "90617e509b75f90c852abe6d0791bf1b019f06cbec22e787e3ff0468ca3d3ae3"
+    },
+    "assets/img/posts/monitorsfour/image_3.png": {
+      "sha256": "5f8b42e85d665fd4a7627b7e651f08ef9d60d71ff3a8a9df7c4e0db59708fbee"
+    },
+    "assets/img/posts/monitorsfour/image_4.png": {
+      "sha256": "d76a90bbadb2905213919325de6d3767d5321cead4619cafa717cd729bfc9d48"
+    },
+    "assets/img/posts/monitorsfour/image_5.png": {
+      "sha256": "4b690a20c81c88232d1f8ff3e8f4d99179c509a89142449281dc30896b2a3cc6"
+    },
+    "assets/img/posts/monitorsfour/image_6.png": {
+      "sha256": "fa7899b7300363ac31a859b9d5a45125bfdab9a9442cc59808dd6ea98ab0b9dd"
+    },
+    "assets/img/posts/monitorsfour/image_7.png": {
+      "sha256": "31219d2de52315dc9f1fc85647d97dd8e0ba4c8606818b20ee13f1caf8e2c70e"
     },
     "assets/img/posts/poc-154672-terminal-policy-proxy-bypass/openwebui-logo.png": {
       "sha256": "5698a3e39513e7b6304ec96c309373ab3af0f70fe794293461de395a94deaa65"
