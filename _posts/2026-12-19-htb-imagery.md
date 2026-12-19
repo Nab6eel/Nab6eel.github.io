@@ -19,6 +19,8 @@ tags:
 author: Nab6eel
 layout: post
 image: /assets/img/posts/htb-imagery/cover.png
+target_type: Machine
+os: Linux
 ---
 
 This is my first htb machine which is built for just fun and understanding i learned most stuff while building because i built this as starting point of my journey and htb accepted it as their own and keep the fuel on :)

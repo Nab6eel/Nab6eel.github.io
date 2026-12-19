@@ -611,6 +611,21 @@
   vertical-align: middle;
 }
 
+.target-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.45rem;
+  border: var(--research-border);
+  border-radius: 4px;
+  color: var(--text-muted-highlight-color);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
 /* CVE record -------------------------------------------------------------- */
 
 .cve-facts {

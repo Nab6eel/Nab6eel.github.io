@@ -14,6 +14,7 @@
         <span class="research-card__category">{{ post.categories | first }}</span>
       {% endif %}
       {% include datetime.html date=post.date lang=lang %}
+      {% include target-badge.html post=post %}
     </div>
     <h3 class="research-card__title"><a class="stretched-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     {% if post.description %}

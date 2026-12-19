@@ -1,0 +1,1 @@
+{% assign _post = include.post %}{% assign _label = _post.os %}{% if _post.target_type %}{% if _label %}{% assign _label = _label | append: ' ' | append: _post.target_type %}{% else %}{% assign _label = _post.target_type %}{% endif %}{% endif %}{% if _label %}<span class="target-badge">{{ _label }}</span>{% endif %}
