@@ -7,12 +7,4 @@
     </aside>
   {% endif %}
 {% endif %}
-{% if page.cve.id %}
-  {% assign linked_pocs = site.posts | where: 'related_cve', page.cve.id %}
-  {% for linked_poc in linked_pocs %}
-    <aside class="related-cve">
-      <span class="related-cve__label">Proof of concept</span>
-      <a href="{{ linked_poc.url | relative_url }}">{{ linked_poc.title }}</a>
-    </aside>
-  {% endfor %}
-{% endif %}
+{% comment %} PoC cards for CVE pages are rendered inside the Proof of concept section by _layouts/cve.html via _includes/poc-card.html {% endcomment %}

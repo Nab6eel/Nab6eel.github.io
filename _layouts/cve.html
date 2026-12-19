@@ -123,7 +123,17 @@ script_includes:
 
   <div class="content">
     {% include cve-facts.html %}
-    {{ content }}
+    {% capture _poc_card %}{% include poc-card.html %}{% endcapture %}
+    {% assign _poc_card = _poc_card | strip %}
+    {% assign _content = content %}
+    {% if _poc_card != "" %}
+      {% assign _parts = content | split: '<h2 id="proof-of-concept">' %}
+      {% if _parts.size > 1 %}
+        {% assign _hp = _parts[1] | split: '</h2>' %}
+        {% capture _content %}{{ _parts[0] }}<h2 id="proof-of-concept">{{ _hp[0] }}</h2>{{ _poc_card }}{% for _p in _hp offset: 1 %}{{ _p }}{% unless forloop.last %}</h2>{% endunless %}{% endfor %}{% for _p in _parts offset: 2 %}<h2 id="proof-of-concept">{{ _p }}{% endfor %}{% endcapture %}
+      {% endif %}
+    {% endif %}
+    {{ _content }}
   </div>
 
   <div class="post-tail-wrapper text-muted">
