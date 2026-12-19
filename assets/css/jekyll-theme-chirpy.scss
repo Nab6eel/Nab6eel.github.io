@@ -603,6 +603,14 @@
   vertical-align: middle;
 }
 
+.feed-card__badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
 /* CVE record -------------------------------------------------------------- */
 
 .cve-facts {

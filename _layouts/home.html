@@ -46,9 +46,7 @@ layout: default
           </span>
           <span class="featured-card__body">
             <span class="featured-card__eyebrow">
-              {% if post.cve.severity %}
-                <span class="severity severity--{{ post.cve.severity | downcase }}">{{ post.cve.severity }}</span>
-              {% endif %}
+              {% include cve-card-meta.html post=post %}
               <span>{{ post.categories | first }}</span>
               {% if post.cve.id %}<span>{{ post.cve.id }}</span>{% endif %}
               {% if post.related_cve %}<span>{{ post.related_cve }}</span>{% endif %}
@@ -271,7 +269,7 @@ layout: default
                     {% endfor %}
                   </span>
                 {% endif %}
-                {% include cve-card-meta.html post=post %}
+                <span class="feed-card__badges">{% include cve-card-meta.html post=post %}</span>
               </div>
 
               {% if post.pin %}
