@@ -65,6 +65,12 @@
       "date": "2026-12-18",
       "sha256": "ca0eae1798130c9c05f4f8d09f7e9615eea2cf5a604bc9f6a4261f4a2c3d3eda",
       "slug": "poc-w4-message-edit-bypass"
+    },
+    "_posts/2026-12-19-htb-imagery.md": {
+      "category": "Walkthroughs",
+      "date": "2026-12-19",
+      "sha256": "451f0b79321a0d6552e6cd2778578413b6808515cd44a9b234c372e1a3f8b0b5",
+      "slug": "htb-imagery"
     }
   },
   "attachments": {
@@ -106,6 +112,72 @@
     },
     "assets/img/posts/htb-cctv/cover.png": {
       "sha256": "104501d665db5511641271361b6106281f6b21c114aa351c26890e50d1e0d39a"
+    },
+    "assets/img/posts/htb-imagery/0adea3c7-c0d6-49c6-98ea-c9f5e00cc539.png": {
+      "sha256": "104b16675e06965b7702ef885b966ef324d7c32423991ff46c2026c4c77bc74f"
+    },
+    "assets/img/posts/htb-imagery/31cc61cf-87f5-4d24-83a8-36084f4d90c8.png": {
+      "sha256": "9c2da4e1c50fe058e0de114862785a3054400f640b4b4219ad1b3ee9fa0af91a"
+    },
+    "assets/img/posts/htb-imagery/3ff6db96-dcbe-4e2a-a4b5-279aa0bd7945.png": {
+      "sha256": "3f03f41d91db7e883003e6e390510333e13de4062ecf8d97c75ac239e3974f83"
+    },
+    "assets/img/posts/htb-imagery/77289029-a6b2-4f8b-be9a-eb531a60906c.png": {
+      "sha256": "e57c4c6a919e71ba619b8781b0c71b0e3e5d2fe185d436d948154284394c814f"
+    },
+    "assets/img/posts/htb-imagery/Screenshot_2025-07-16_18_42_23.png": {
+      "sha256": "052e74de8c8c95fe682558b0f185bcaef2f9c289f1a9a4423de37964ab7476eb"
+    },
+    "assets/img/posts/htb-imagery/Screenshot_2025-07-16_18_48_01.png": {
+      "sha256": "1451ca2912e04d1a3dbdfc3dbdecc0de61998d21892941d43c3b5e9e673c8939"
+    },
+    "assets/img/posts/htb-imagery/Screenshot_2025-07-17_09_48_17.png": {
+      "sha256": "41263ca94488cb1f0faca8264d1aefb53aa4a2fa358fdfc73a2c0ea9867959f8"
+    },
+    "assets/img/posts/htb-imagery/Screenshot_2025-07-18_at_10-27-24_Image_Gallery.png": {
+      "sha256": "da82d495d191cd1b8fa7bb03afb0600f22b37bb5b317343368bef1c118ece8a5"
+    },
+    "assets/img/posts/htb-imagery/e78a47ac-6f54-40cf-8ea1-dee6e68457d5.png": {
+      "sha256": "126a673a05f10bef9cea3b40b46955bba72979234bd8589e48a65efa4b9934eb"
+    },
+    "assets/img/posts/htb-imagery/image.png": {
+      "sha256": "2f142bacd90e5e239d23f0f6ceb50ca58920046107880d72b2dad26a3c6ab5f9"
+    },
+    "assets/img/posts/htb-imagery/image_1.png": {
+      "sha256": "5f8891c8dba6e8cdd22ecc630da15261da9c90302fa7238176d843d93d6e4f78"
+    },
+    "assets/img/posts/htb-imagery/image_10.png": {
+      "sha256": "f44f677f5bea5179d6e7825a2b813c060fb23ee7dac142e83b63bb6f173012a2"
+    },
+    "assets/img/posts/htb-imagery/image_11.png": {
+      "sha256": "f40d9a79a3f6d6f0a76953fb9585a7bafd785c5cff86e0cd08fd2c317f99ce25"
+    },
+    "assets/img/posts/htb-imagery/image_2.png": {
+      "sha256": "397d95ff5a14135f596e673e1eaa21f8b9edfe7b35c370450602fcb600babe36"
+    },
+    "assets/img/posts/htb-imagery/image_3.png": {
+      "sha256": "edee202815050f93b46a163e5eac08aaf97f5fcaee66e96af9c16351a9c5471d"
+    },
+    "assets/img/posts/htb-imagery/image_4.png": {
+      "sha256": "0b50b88e08a74658528754436421e89c8f4afa1bf1107d196076af7241a571e8"
+    },
+    "assets/img/posts/htb-imagery/image_5.png": {
+      "sha256": "c705553302416a8d1e3c90caa48b6445e30220957156744afd2cd16624461e00"
+    },
+    "assets/img/posts/htb-imagery/image_6.png": {
+      "sha256": "7b85d6e03fbe016be7beacf5280a89c2fa7f8ed98ec409ac16ec8ef7e624d367"
+    },
+    "assets/img/posts/htb-imagery/image_7.png": {
+      "sha256": "3919fc5c6206102505136cf46a269d6c144d0fc5d3e9c64e75d9162f29634379"
+    },
+    "assets/img/posts/htb-imagery/image_8.png": {
+      "sha256": "ee53fefadd4f452c38fcae7219c42a09d04b169b2657b5eea94665edb8f55953"
+    },
+    "assets/img/posts/htb-imagery/image_9.png": {
+      "sha256": "0f6581b84a3e199ae2177253b07924c8749dfcefdba352616193bf8ad38ed556"
+    },
+    "assets/img/posts/htb-imagery/transformed_0476ddd0-bc97-41c8-a0a3-d2c5dbd95dea.png": {
+      "sha256": "e6f509df2889fc089fdf3c0f98e88ddb24e50b58fe9cddf4cb50715e90133691"
     },
     "assets/img/posts/htb-pentest-notes/cover.png": {
       "sha256": "4d0f4a460d8dd97e400a44c7d263b04f329d9fb6423ca21da688190979a231a2"
