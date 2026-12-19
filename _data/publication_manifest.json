@@ -6,6 +6,12 @@
       "sha256": "2f28ca3d2e79e17a8026f1d6c986d93ea800c3eb34641b5c1519b54f9dc52340",
       "slug": "2025-08-01-dpy-aescrypt"
     },
+    "_posts/2025-10-12-signed.md": {
+      "category": "Walkthroughs",
+      "date": "2025-10-12",
+      "sha256": "1a6d68bcaa24d177b5f56babd54499a69a0d963fc9bd6ef30a65d0daf48d38e1",
+      "slug": "signed"
+    },
     "_posts/2025-10-24-puppy.md": {
       "category": "Walkthroughs",
       "date": "2025-10-24",
@@ -259,6 +265,12 @@
     },
     "assets/img/posts/puppy/image_6.png": {
       "sha256": "27ab1464d95ff0baed47984a3f77a264200aeeec470d8304b545b075db0c0c57"
+    },
+    "assets/img/posts/signed/cover.png": {
+      "sha256": "d75865f96d317ef9688f9d3bd0e60482f9d79c09e4688a98f2b03877df7cd0ac"
+    },
+    "assets/img/posts/signed/image.png": {
+      "sha256": "a73902be8f5ffa20d846f59225ed1349484e09cf82f73b0d9745344e58d63469"
     },
     "assets/img/posts/thm-soupedecode/cover.png": {
       "sha256": "459c170b8575a925341a18c3b51fb19cb7a39721d891be6f4d84ae8534f25894"
