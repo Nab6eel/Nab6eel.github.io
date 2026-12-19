@@ -603,6 +603,13 @@
   vertical-align: middle;
 }
 
+/* Homepage cards only: neutral severity pills (no variant colour). */
+.featured-card__eyebrow .severity,
+.feed-card__badges .severity {
+  color: var(--text-muted-highlight-color);
+  background: transparent;
+}
+
 .feed-card__badges {
   display: inline-flex;
   align-items: center;
