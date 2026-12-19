@@ -60,6 +60,12 @@
       "sha256": "137021e88737da297a3bc8f3f2f594b939f9a3c71f75a81c886bc94f03c7a5b3",
       "slug": "rustykey"
     },
+    "_posts/2025-11-21-eighteen.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-21",
+      "sha256": "4e9ee53ba5a4705e87c4d0f3ce361dcef9b1a9c64ecaf1847d877041b9dc6867",
+      "slug": "eighteen"
+    },
     "_posts/2026-03-08-htb-cctv.md": {
       "category": "",
       "date": "2026-03-08",
@@ -181,6 +187,18 @@
     },
     "assets/img/posts/driver/image_1.png": {
       "sha256": "ec9acbf96b2d54a7812482421576d2d8d7231046b9fbc4e855ab3f65b438972d"
+    },
+    "assets/img/posts/eighteen/cover.png": {
+      "sha256": "0b4d2e37fe4fe8b0de3c2e8d8461ba961f9e0d2bb2441988909b9d03ce5d5b78"
+    },
+    "assets/img/posts/eighteen/image.png": {
+      "sha256": "0dee717046c5bc9f3ac61228e8c9eb272c77ba54eccd1bfcaef0e5a03beb5377"
+    },
+    "assets/img/posts/eighteen/image_1.png": {
+      "sha256": "2a96e326996f1286e2c2f98be7a103bf6ff37ee999fc49a899709f635cddb342"
+    },
+    "assets/img/posts/eighteen/image_2.png": {
+      "sha256": "d1915793132a6b839622738e7a06ccaa03813b82a2f92cb941225b72ba03a8a6"
     },
     "assets/img/posts/htb-cctv/cctv-01.png": {
       "sha256": "697058ab538a5762da578b7d7037c867c0bacb872aa8a0a0cf4ee5913bf84eb6"
