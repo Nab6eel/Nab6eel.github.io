@@ -48,6 +48,12 @@
       "sha256": "01caffc80b21b0a673de71d81f69313a1bbfc500c92d771445cf16b91845fefc",
       "slug": "cicada"
     },
+    "_posts/2025-11-05-certified.md": {
+      "category": "Walkthroughs",
+      "date": "2025-11-05",
+      "sha256": "532d5034af200ef3fbfd5fb7ac3fbfc1918f8c2a83d28717c3767e5391cc5ce2",
+      "slug": "certified"
+    },
     "_posts/2025-11-06-rustykey.md": {
       "category": "Walkthroughs",
       "date": "2025-11-06",
@@ -127,6 +133,24 @@
     },
     "assets/img/posts/baby/image.png": {
       "sha256": "43fe6aa8126e7e9632ff89be8355b7fa37f70f5db2463b6547aefd8aa40b60a0"
+    },
+    "assets/img/posts/certified/cover.png": {
+      "sha256": "07c104727e6c92bbc7920fc7ff4adb1a34c6972ae1550cfdf63d3749fd6cdc54"
+    },
+    "assets/img/posts/certified/image.png": {
+      "sha256": "24bdcc7ebd6651a8427371b894a15579b788ff5a4cba0f077a0ea4b821487a3e"
+    },
+    "assets/img/posts/certified/image_1.png": {
+      "sha256": "1b104dab559e1518edfb092d517b806ee0eebeaa2549e041e5257de9580b6b98"
+    },
+    "assets/img/posts/certified/image_2.png": {
+      "sha256": "085e0ec95722f2f79e1aebe47a01fb0c02fde5c67a0a6256102290fccf18090f"
+    },
+    "assets/img/posts/certified/image_3.png": {
+      "sha256": "2878e5d450c2f15393df708a5bf7c33514963bc52a575ae043e865924257eeee"
+    },
+    "assets/img/posts/certified/image_4.png": {
+      "sha256": "56dd60573b0b05a26c3d0b9527be879673b78fd178de1b05eabaaff81a76a16b"
     },
     "assets/img/posts/cicada/cover.png": {
       "sha256": "682fa75b3153fa2adcde2fe09230f3b49511bb43aba30a71e4c890ac327e0ea6"
