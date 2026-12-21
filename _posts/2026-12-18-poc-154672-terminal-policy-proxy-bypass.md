@@ -188,7 +188,6 @@ The same technique was reproduced against three additional named policies, resul
 
 #### POC 
 ```python
-```python
 #!/usr/bin/env python3
 """
 PoC: Cross-Policy Authorization Bypass in Terminal Per-Chat Mode (CWE-863).
@@ -391,7 +390,6 @@ def now():
 
 if __name__ == '__main__':
     sys.exit(main()) 
-```
 ```
 #### Output
 ```text
